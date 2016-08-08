@@ -14,6 +14,10 @@
 
 ![Area Chart - Basic](http://www.frankclosset.be/d3/area-spline.png)
 
+### Step Before
+
+![Area Chart - Basic](http://www.frankclosset.be/d3/area-step-before.png)
+
 ## Bar Charts
 
 ![Bar Chart - Basic](http://www.frankclosset.be/d3/bar-basic.png)
