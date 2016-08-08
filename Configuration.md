@@ -1,3 +1,6 @@
+## Canvas
+
+
 ## Title
 
 The title is displayed at the top of the chart. Optionally, you can add a subtitle always shown beneath it.
