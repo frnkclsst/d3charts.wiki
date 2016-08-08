@@ -1,1 +1,2 @@
-Welcome to the d3charts wiki!
+[Getting Started](Getting Started)
+[Configuration](Configuration)
