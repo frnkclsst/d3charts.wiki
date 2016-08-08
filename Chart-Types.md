@@ -4,7 +4,7 @@
 
 ## Area Charts
 
-![Area Chart - Basic](http://www.frankclosset.be/d3/are-basic.png)
+![Area Chart - Basic](http://www.frankclosset.be/d3/area-basic.png)
 
 ## Bar Charts
 
