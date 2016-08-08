@@ -10,6 +10,10 @@ The title is displayed at the top of the chart. Optionally, you can add a subtit
         "text": "Population Growth per Region",
     }
 
-###title.align
+<a href="title.align">#</a> title.align
 
 default value is center
+
+<a href="title.height">#</a> title.height
+
+<a href="title.margin">#</a> title.margin
