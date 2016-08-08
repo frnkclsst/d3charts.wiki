@@ -6,8 +6,8 @@ The title is displayed at the top of the chart. Optionally, you can add a subtit
 	"align": "center",
 	"height": 50,
 	"margin": 15,
-	"subtitle": "Source: wikipedia.org"
-        "text": "Population Growth per Region",
+	"subtitle": "Source: wikipedia.org",
+	"text": "Population Growth per Region"
     }
 
 <a name="title.align" href="#title.align">#</a> title.<b>align</b>
