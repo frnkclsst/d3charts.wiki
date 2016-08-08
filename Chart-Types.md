@@ -12,6 +12,7 @@
 
 ## Column Charts
 
+![Column Chart - Basic](http://www.frankclosset.be/d3/column-basic.png)
 
 ## Pie Charts
 
