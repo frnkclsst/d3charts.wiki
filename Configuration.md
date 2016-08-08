@@ -9,3 +9,7 @@ The title is displayed at the top of the chart. Optionally, you can add a subtit
 	"subtitle": "Source: wikipedia.org"
         "text": "Population Growth per Region",
     }
+
+###title.align
+
+default value is center
