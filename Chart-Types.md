@@ -16,7 +16,7 @@
 
 ### Step Before
 
-![Area Chart - Basic](http://www.frankclosset.be/d3/area-step-before.png)
+![Area Chart - Basic](http://www.frankclosset.be/d3/area-stepbefore.png)
 
 ## Bar Charts
 
