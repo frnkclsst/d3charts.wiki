@@ -1,2 +1,3 @@
-[Getting Started](Getting Started)
-[Configuration](Configuration)
+- [Getting Started](Getting Started)
+- [Chart Types](Chart Types)
+- [Configuration](Configuration)
