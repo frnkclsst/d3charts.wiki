@@ -1,10 +1,18 @@
 ## Line Charts
 
+### Basic
+
 ![Line Chart - Basic](http://www.frankclosset.be/d3/line-basic.png)
 
 ## Area Charts
 
+### Basic
+
 ![Area Chart - Basic](http://www.frankclosset.be/d3/area-basic.png)
+
+### Spline
+
+![Area Chart - Basic](http://www.frankclosset.be/d3/area-spline.png)
 
 ## Bar Charts
 
