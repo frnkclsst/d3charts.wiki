@@ -20,7 +20,13 @@
 
 ## Bar Charts
 
+### Basic
+
 ![Bar Chart - Basic](http://www.frankclosset.be/d3/bar-basic.png)
+
+### Negative Stack
+
+![Bar Chart - Basic](http://www.frankclosset.be/d3/bar-negative-stack.png)
 
 ## Column Charts
 
