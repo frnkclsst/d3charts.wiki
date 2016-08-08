@@ -1,7 +1,7 @@
-# Line Charts
+## Line Charts
 
-# Bar Charts
+## Bar Charts
 
-# Column Charts
+## Column Charts
 
-# Pie Charts
+## Pie Charts
