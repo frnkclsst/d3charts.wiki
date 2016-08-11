@@ -2,6 +2,8 @@
 
 <a name="canvas.height" href="#canvas.height">#</a> canvas.<b>height</b>
 
+The height of your chart if no value is provided in your css. See (styling your chart)[].
+
 <a name="canvas.padding" href="#canvas.padding">#</a> canvas.<b>padding</b>
 
 <a name="canvas.width" href="#canvas.width">#</a> canvas.<b>width</b>
