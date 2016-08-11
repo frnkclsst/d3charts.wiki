@@ -1,5 +1,12 @@
 ## Canvas
 
+## Categories
+
+## xAxis
+
+## yAxis
+
+## Series
 
 ## Title
 
@@ -22,3 +29,5 @@ Aligns to title inside the title area. Possible values for the ```align``` attri
 <a name="title.height" href="#title.height">#</a> title.<b>height</b>
 
 <a name="title.margin" href="#title.margin">#</a> title.<b>margin</b>
+
+## Tooltip
