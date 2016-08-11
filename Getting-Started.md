@@ -56,6 +56,7 @@ var settings = {
 	}
 };
 </script>
+```
 
 Draw your chart
 
