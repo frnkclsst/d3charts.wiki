@@ -87,3 +87,5 @@ Draw your chart
 ```
 
 ## Chart settings
+
+See [Chart Settings](Chart Settings)
