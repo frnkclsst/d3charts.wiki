@@ -30,7 +30,7 @@ The title is displayed at the top of the chart. Optionally, you can add a subtit
 
 <a name="title.align" href="#title.align">#</a> title.<b>align</b>
 
-Aligns to title inside the title area. Possible values for the ```align``` attribute are "left", "center" and right", and defaults to "center" if no value is provided.
+Aligns to title inside the title area. Possible values for the ```align``` attribute are ```left```, ```center``` and ```right```, and defaults to ```center``` if no value is provided.
 
 <a name="title.height" href="#title.height">#</a> title.<b>height</b>
 
