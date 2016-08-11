@@ -36,7 +36,8 @@ var settings = {
 	},
 	"categories": {
 		"format": "%s",
-		"data": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+		"data": ["Jan", "Feb", "Mar", "Apr", "May", "Jun",
+			 "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 	},
 	"series": {
 		"data": [{
