@@ -8,6 +8,10 @@
 
 ## Categories
 
+<a name="categories.format" href="#categories.format">#</a> categories.<b>format</b>
+
+<a name="categories.data" href="#categories.data">#</a> categories.<b>data</b>
+
 ## xAxis
 
 ## yAxis
