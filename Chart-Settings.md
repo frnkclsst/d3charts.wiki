@@ -36,4 +36,8 @@ Aligns to title inside the title area. Possible values for the ```align``` attri
 
 <a name="title.margin" href="#title.margin">#</a> title.<b>margin</b>
 
+<a name="title.subtitle" href="#title.subtitle">#</a> title.<b>subtitle</b>
+
+<a name="title.text" href="#title.text">#</a> title.<b>text</b>
+
 ## Tooltip
