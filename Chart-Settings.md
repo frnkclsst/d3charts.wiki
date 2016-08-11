@@ -1,5 +1,11 @@
 ## Canvas
 
+<a name="canvas.height" href="#canvas.height">#</a> canvas.<b>height</b>
+
+<a name="canvas.padding" href="#canvas.padding">#</a> canvas.<b>padding</b>
+
+<a name="canvas.width" href="#canvas.width">#</a> canvas.<b>width</b>
+
 ## Categories
 
 ## xAxis
