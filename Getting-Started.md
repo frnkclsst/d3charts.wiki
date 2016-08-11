@@ -1,3 +1,7 @@
+## Installation
+
+## Creating charts
+
 Add an element to which your chart will be bound
 
 ```html
@@ -66,3 +70,5 @@ Draw your chart
 	chart.draw();
 </script>
 ```
+
+## Chart settings
