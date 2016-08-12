@@ -1,21 +1,10 @@
-## Installation
-
-1. Install dependencies
-
- ```
- npm install gulp-cli -g
- npm install
- ```
-
-2. Build and start server
-
- ```
- gulp serve
- ```
-
-The following page will open `http://localhost:9005/index.html
-
 ## Creating charts
+
+Reference the JavaScript files in the ```<head>``` section of your web page.
+
+```js
+<script src="js/d3.charts.js"></script>
+```
 
 Add an element to which your chart will be bound
 
