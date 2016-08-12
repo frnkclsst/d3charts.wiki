@@ -1,3 +1,4 @@
 - [Getting Started](Getting Started)
 - [Chart Types](Chart Types)
 - [Settings](Chart Settings)
+- [Contribute](Contribute)
