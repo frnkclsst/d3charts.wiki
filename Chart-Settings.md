@@ -16,6 +16,20 @@ The height of your chart if no value is provided in your css. See (styling your 
 
 ## xAxis
 
+```json
+"xAxis": {
+   "gridlines": "none",
+   "position": "top",
+   "labels": {
+      "rotate": "0"
+   },
+   "tickmarks": "no",
+   "title": {
+      "text": "Year"
+   }
+}
+```
+
 ## yAxis
 
 ## Series
