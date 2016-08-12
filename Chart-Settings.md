@@ -35,6 +35,12 @@ The height of your chart if no value is provided in your css. See (styling your 
 
 <a name="xAxis.orient" href="#xAxis.orient">#</a> xAxis.<b>orient</b>
 
+The following orientations are supported:
+* ```"top"``` - horizontal axis with ticks above the domain path
+* ```"bottom"``` - horizontal axis with ticks below the domain path
+
+If <i>orientation</i> is not specified, the orientation defaults to ```"bottom"```.
+
 <a name="xAxis.ticks" href="#xAxis.ticks">#</a> xAxis.<b>ticks</b>
 
 <a name="xAxis.tickmarks" href="#xAxis.tickmarks">#</a> xAxis.<b>tickmarks</b>
@@ -61,6 +67,12 @@ The height of your chart if no value is provided in your css. See (styling your 
 <a name="yAxis.labels" href="#yAxis.labels">#</a> yAxis.<b>labels</b>
 
 <a name="yAxis.orient" href="#yAxis.orient">#</a> yAxis.<b>orient</b>
+
+The following orientations are supported:
+* ```"left"``` - vertical axis with ticks to the left of the domain path
+* ```"right"``` - vertical axis with ticks to the right of the domain path
+
+If <i>orientation</i> is not specified, the orientation defaults to ```"left"```.
 
 <a name="yAxis.ticks" href="#yAxis.ticks">#</a> yAxis.<b>ticks</b>
 
