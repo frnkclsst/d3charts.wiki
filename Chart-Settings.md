@@ -19,18 +19,54 @@ The height of your chart if no value is provided in your css. See (styling your 
 ```json
 "xAxis": {
    "gridlines": "none",
-   "position": "top",
    "labels": {
       "rotate": "0"
    },
+   "orient": "top",
    "tickmarks": "no",
    "title": {
       "text": "Year"
    }
 }
 ```
+<a name="xAxis.gridlines" href="#xAxis.gridlines">#</a> xAxis.<b>gridlines</b>
+
+<a name="xAxis.labels" href="#xAxis.labels">#</a> xAxis.<b>labels</b>
+
+<a name="xAxis.orient" href="#xAxis.orient">#</a> xAxis.<b>orient</b>
+
+<a name="xAxis.ticks" href="#xAxis.ticks">#</a> xAxis.<b>ticks</b>
+
+<a name="xAxis.tickmarks" href="#xAxis.tickmarks">#</a> xAxis.<b>tickmarks</b>
+
+<a name="xAxis.title" href="#xAxis.title">#</a> xAxis.<b>title</b>
 
 ## yAxis
+
+```json
+"yAxis": {
+   "gridlines": "none",
+   "labels": {
+      "rotate": "0"
+   },
+   "orient": "left",
+   "tickmarks": "no",
+   "title": {
+      "text": "Population"
+   }
+}
+```
+<a name="yAxis.gridlines" href="#yAxis.gridlines">#</a> yAxis.<b>gridlines</b>
+
+<a name="yAxis.labels" href="#yAxis.labels">#</a> yAxis.<b>labels</b>
+
+<a name="yAxis.orient" href="#yAxis.orient">#</a> yAxis.<b>orient</b>
+
+<a name="yAxis.ticks" href="#yAxis.ticks">#</a> yAxis.<b>ticks</b>
+
+<a name="yAxis.tickmarks" href="#yAxis.tickmarks">#</a> yAxis.<b>tickmarks</b>
+
+<a name="yAxis.title" href="#yAxis.title">#</a> yAxis.<b>title</b>
 
 ## Series
 
