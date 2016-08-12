@@ -28,31 +28,6 @@ Define the settings of your chart
 ```js
 <script>
 var settings = {
-	"canvas": {
-		"height": 300,
-		"width": 600,
-		"padding": 50
-	},
-	"xAxis": {
-		"gridlines": "none",
-		"position": "top",
-		"labels": {
-			"rotate": "0"
-		},
-		"tickmark": "no",
-		"title": {
-			"text": "Month"
-		}
-	},
-	"yAxis": {
-		"gridlines": "none",
-		"position": "left",
-		"tickmark": "yes",
-		"tickmark": "no",
-		"title": {
-			"text": "Temperature"
-		}
-	},
 	"categories": {
 		"format": "%s",
 		"data": ["Jan", "Feb", "Mar", "Apr", "May", "Jun",
