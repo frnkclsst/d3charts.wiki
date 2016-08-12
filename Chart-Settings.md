@@ -97,3 +97,5 @@ Aligns to title inside the title area. Possible values for the ```align``` attri
 <a name="title.text" href="#title.text">#</a> title.<b>text</b>
 
 ## Tooltip
+
+![tooltip](http://www.frankclosset.be/d3/tooltip-example.png)
