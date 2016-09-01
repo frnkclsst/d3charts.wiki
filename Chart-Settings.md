@@ -43,8 +43,6 @@ The following orientations are supported:
 
 If <i>orientation</i> is not specified, the orientation defaults to ```"bottom"```.
 
-<a name="xAxis.ticks" href="#xAxis.ticks">#</a> xAxis.<b>ticks</b>
-
 <a name="xAxis.tickmarks" href="#xAxis.tickmarks">#</a> xAxis.<b>tickmarks</b>
 
 <a name="xAxis.title" href="#xAxis.title">#</a> xAxis.<b>title</b>
@@ -77,8 +75,6 @@ The following orientations are supported:
 * ```"right"``` - vertical axis with ticks to the right of the domain path
 
 If <i>orientation</i> is not specified, the orientation defaults to ```"left"```.
-
-<a name="yAxis.ticks" href="#yAxis.ticks">#</a> yAxis.<b>ticks</b>
 
 <a name="yAxis.tickmarks" href="#yAxis.tickmarks">#</a> yAxis.<b>tickmarks</b>
 
