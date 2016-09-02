@@ -20,7 +20,7 @@ The height of your chart if no value is provided in your css. By default, the he
 "xAxis": {
    "gridlines": "none",
    "labels": {
-      "rotate": "0"
+      "rotate": 0
    },
    "orient": "top",
    "tickmarks": "no",
@@ -53,7 +53,7 @@ If <i>orientation</i> is not specified, the orientation defaults to ```"bottom"`
 "yAxis": {
    "gridlines": "none",
    "labels": {
-      "rotate": "0"
+      "rotate": 0
    },
    "orient": "left",
    "tickmarks": "no",
