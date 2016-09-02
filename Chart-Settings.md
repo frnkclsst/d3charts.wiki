@@ -103,6 +103,8 @@ If <i>orientation</i> is not specified, the orientation defaults to ```"left"```
 * ```cardinal-closed``` - a closed Cardinal spline, as in a loop.
 * ```monotone``` - cubic interpolation that preserves monotonicity in y.
 
+<a name="linechart.showMarkers" href="#linechart.showMarkers">#</a> linechart.<b>showMarkers</b>
+
 ## Series
 
 ## Title
