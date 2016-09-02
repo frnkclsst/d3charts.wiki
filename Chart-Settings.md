@@ -6,7 +6,11 @@ The height of your chart if no value is provided in your css. By default, the he
 
 <a name="canvas.padding" href="#canvas.padding">#</a> canvas.<b>padding</b>
 
+The padding of the plotarea. 
+
 <a name="canvas.width" href="#canvas.width">#</a> canvas.<b>width</b>
+
+The width of your chart if no value is provided in your css. By default, the width is taken from your css.
 
 ## Categories
 
