@@ -86,6 +86,13 @@ If <i>orientation</i> is not specified, the orientation defaults to ```"left"```
 
 ## Line Chart
 
+```
+"linechart": {
+   "fillArea": true,
+   "interpolation": "linear",
+   "showMarkers": true
+}
+```
 <a name="linechart.fillArea" href="#linechart.fillArea">#</a> linechart.<b>fillArea</b>
 
 <a name="linechart.interpolation" href="#linechart.interpolation">#</a> linechart.<b>interpolation</b>
