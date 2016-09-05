@@ -22,6 +22,12 @@ The width of your chart if no value is provided in your css. By default, the wid
 
 ## Categories
 
+```
+"categories": {
+   "format": "%Y",
+   "data": ["1940", "1941", "1942", "1943", "1944", "1945", "1946", "1947", "1948", "1949"]
+}
+``` 
 <a name="categories.format" href="#categories.format">#</a> categories.<b>format</b>
 
 <a name="categories.data" href="#categories.data">#</a> categories.<b>data</b>
