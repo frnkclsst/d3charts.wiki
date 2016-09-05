@@ -1,5 +1,13 @@
 ## Canvas
 
+```
+"canvas": {
+   "height": 300,
+   "width": 600,
+   "padding": 50
+}
+```
+
 <a name="canvas.height" href="#canvas.height">#</a> canvas.<b>height</b>
 
 The height of your chart if no value is provided in your css. By default, the height is taken from your css.
