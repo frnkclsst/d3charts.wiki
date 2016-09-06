@@ -30,7 +30,10 @@ The width of your chart if no value is provided in your css. By default, the wid
 ``` 
 <a name="categories.format" href="#categories.format">#</a> categories.<b>format</b>
 
-For more information, see [d3.format](https://github.com/d3/d3-3.x-api-reference/blob/master/Formatting.md#d3_format) specifiers
+Allowed values are:
+* strings: ```%s```
+* numbers: see [d3.format](https://github.com/d3/d3-3.x-api-reference/blob/master/Formatting.md#d3_format)
+* time: see [d3.time.format](https://github.com/d3/d3-3.x-api-reference/blob/master/Time-Formatting#format)
 
 <a name="categories.data" href="#categories.data">#</a> categories.<b>data</b>
 
