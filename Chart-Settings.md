@@ -30,10 +30,12 @@ The width of your chart if no value is provided in your css. By default, the wid
 ``` 
 <a name="categories.format" href="#categories.format">#</a> categories.<b>format</b>
 
+Specifies how the incoming value is formatted: 
+
 Allowed values are:
-* strings: ```%s```
-* numbers: see [d3.format](https://github.com/d3/d3-3.x-api-reference/blob/master/Formatting.md#d3_format)
-* time: see [d3.time.format](https://github.com/d3/d3-3.x-api-reference/blob/master/Time-Formatting#format)
+* ```%s``` - for strings
+* ```%n``` - for numbers
+* [d3.time.format](https://github.com/d3/d3-3.x-api-reference/blob/master/Time-Formatting#format) - for time
 
 <a name="categories.data" href="#categories.data">#</a> categories.<b>data</b>
 
@@ -142,6 +144,13 @@ If <i>orientation</i> is not specified, the orientation defaults to ```"left"```
 <a name="linechart.showMarkers" href="#linechart.showMarkers">#</a> linechart.<b>showMarkers</b>
 
 ## Series
+
+<a name="series.data.tooltipPointFormat" href="#series.data.tooltipPointFormat">#</a> series.<b>data.tooltipPointFormat</b>
+
+Allowed values are:
+* strings: ```%s```
+* numbers: see [d3.format](https://github.com/d3/d3-3.x-api-reference/blob/master/Formatting.md#d3_format)
+* time: see [d3.time.format](https://github.com/d3/d3-3.x-api-reference/blob/master/Time-Formatting#format)
 
 ## Title
 
