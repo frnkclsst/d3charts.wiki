@@ -43,6 +43,7 @@ The width of your chart if no value is provided in your css. By default, the wid
    "orient": "top",
    "tickmarks": "no",
    "title": {
+      "align": "center",
       "text": "Year"
    }
 }
@@ -63,7 +64,16 @@ If <i>orientation</i> is not specified, the orientation defaults to ```"bottom"`
 
 <a name="xAxis.tickmarks" href="#xAxis.tickmarks">#</a> xAxis.<b>tickmarks</b>
 
-<a name="xAxis.title" href="#xAxis.title">#</a> xAxis.<b>title</b>
+<a name="xAxis.title.align" href="#xAxis.title.align">#</a> xAxis.<b>title.align</b>
+
+Aligns the title of the axis. By default, the title will be centered.
+
+Allowed values are:
+* ```left```
+* ```center```
+* ```right```
+
+<a name="xAxis.title.text" href="#xAxis.title.text">#</a> xAxis.<b>title.text</b>
 
 ## yAxis
 
