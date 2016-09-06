@@ -91,7 +91,8 @@ Allowed values are:
    "orient": "left",
    "tickmarks": "no",
    "title": {
-      "text": "Population"
+      "text": "Population",
+      "valign": "top"
    }
 }
 ```
@@ -111,7 +112,9 @@ If <i>orientation</i> is not specified, the orientation defaults to ```"left"```
 
 <a name="yAxis.tickmarks" href="#yAxis.tickmarks">#</a> yAxis.<b>tickmarks</b>
 
-<a name="yAxis.title" href="#yAxis.title">#</a> yAxis.<b>title</b>
+<a name="yAxis.title.text" href="#yAxis.title.text">#</a> yAxis.<b>title.text</b>
+
+<a name="yAxis.title.valign" href="#yAxis.title.valign">#</a> yAxis.<b>title.valign</b>
 
 ## Line Chart
 
