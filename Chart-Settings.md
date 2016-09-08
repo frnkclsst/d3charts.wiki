@@ -169,12 +169,14 @@ If <i>orientation</i> is not specified, the orientation defaults to ```"left"```
 
 <a name="series.tooltipPointFormat" href="#series.tooltipPointFormat">#</a> series.<b>tooltipPointFormat</b>
 
-<a name="series.showLabels" href="#series.showLabels">#</a> series.<b>showLabels</b>
-
-Allowed values are:
+Formats the value that is displayed in the tooltip. Allowed values are:
 * strings: ```%s```
 * numbers: see [d3.format](https://github.com/d3/d3-3.x-api-reference/blob/master/Formatting.md#d3_format)
 * time: see [d3.time.format](https://github.com/d3/d3-3.x-api-reference/blob/master/Time-Formatting#format)
+
+<a name="series.showLabels" href="#series.showLabels">#</a> series.<b>showLabels</b>
+
+Shows labels with the value on the chart. Currently only implemented for Column charts
 
 ## Title
 
