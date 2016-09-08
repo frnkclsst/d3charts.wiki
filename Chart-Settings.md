@@ -165,7 +165,9 @@ If <i>orientation</i> is not specified, the orientation defaults to ```"left"```
 ```
 <a name="series.data" href="#series.data">#</a> series.<b>data</b>
 
-<a name="series.data.tooltipPointFormat" href="#series.data.tooltipPointFormat">#</a> series.<b>data.tooltipPointFormat</b>
+<a name="series.tooltipSuffix" href="#series.tooltipSuffix">#</a> series.<b>tooltipSuffix</b>
+
+<a name="series.tooltipPointFormat" href="#series.tooltipPointFormat">#</a> series.<b>tooltipPointFormat</b>
 
 <a name="series.showLabels" href="#series.showLabels">#</a> series.<b>showLabels</b>
 
