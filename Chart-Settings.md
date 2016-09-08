@@ -146,7 +146,28 @@ If <i>orientation</i> is not specified, the orientation defaults to ```"left"```
 
 ## Series
 
+```
+"series": {
+   "data": [{
+      "name": "Rainfall",
+      "data": [49.94, 71.53, 106.40],
+      "tooltipSuffix": " mm",
+      "tooltipPointFormat": ".2f"
+   },
+   {
+      "name": "Temperature",
+      "data": [7.0, 6.9, 9.5],
+      "tooltipSuffix": " °C",
+      "tooltipPointFormat": ".1f"
+   }],
+   "showLabels": true
+}
+```
+<a name="series.data" href="#series.data">#</a> series.<b>data</b>
+
 <a name="series.data.tooltipPointFormat" href="#series.data.tooltipPointFormat">#</a> series.<b>data.tooltipPointFormat</b>
+
+<a name="series.showLabels" href="#series.showLabels">#</a> series.<b>showLabels</b>
 
 Allowed values are:
 * strings: ```%s```
