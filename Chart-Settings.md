@@ -30,7 +30,7 @@ The width of your chart if no value is provided in your css. By default, the wid
 ``` 
 <a name="categories.format" href="#categories.format">#</a> categories.<b>format</b>
 
-Specifies how the incoming value is formatted. Allowed values are:
+Specifies how incoming values are formatted:
 * ```%s``` - for strings
 * ```%n``` - for numbers
 * [d3.time.format](https://github.com/d3/d3-3.x-api-reference/blob/master/Time-Formatting.md) - for time
