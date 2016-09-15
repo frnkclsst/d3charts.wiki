@@ -47,7 +47,7 @@ Specifies how incoming values are formatted:
       "rotate": 0
    },
    "orient": "top",
-   "tickmarks": "no",
+   "tickmarks": true,
    "title": {
       "align": "center",
       "text": "Year"
@@ -93,7 +93,7 @@ Allowed values are:
       "rotate": 0
    },
    "orient": "left",
-   "tickmarks": "no",
+   "tickmarks": false
    "title": {
       "text": "Population",
       "valign": "top"
