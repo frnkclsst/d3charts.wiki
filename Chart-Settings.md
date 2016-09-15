@@ -41,6 +41,7 @@ Specifies how incoming values are formatted:
 
 ```json
 "xAxis": {
+   "format": "%",
    "gridlines": "none",
    "labels": {
       "rotate": 0
@@ -53,6 +54,8 @@ Specifies how incoming values are formatted:
    }
 }
 ```
+<a name="xAxis.format" href="#xAxis.format">#</a> xAxis.<b>format</b>
+
 <a name="xAxis.gridlines" href="#xAxis.gridlines">#</a> xAxis.<b>gridlines</b>
 
 <a name="xAxis.labels" href="#xAxis.labels">#</a> xAxis.<b>labels</b>
@@ -84,6 +87,7 @@ Allowed values are:
 
 ```json
 "yAxis": {
+   "format": "%",
    "gridlines": "none",
    "labels": {
       "rotate": 0
@@ -96,6 +100,8 @@ Allowed values are:
    }
 }
 ```
+<a name="yAxis.format" href="#yAxis.format">#</a> yAxis.<b>format</b>
+
 <a name="yAxis.gridlines" href="#yAxis.gridlines">#</a> yAxis.<b>gridlines</b>
 
 <a name="yAxis.labels" href="#yAxis.labels">#</a> yAxis.<b>labels</b>
