@@ -154,6 +154,7 @@ If <i>orientation</i> is not specified, the orientation defaults to ```"left"```
 
 ```
 "series": {
+   "animate": false,
    "data": [{
       "name": "Rainfall",
       "data": [49.94, 71.53, 106.40],
