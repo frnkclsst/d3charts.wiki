@@ -170,6 +170,8 @@ If <i>orientation</i> is not specified, the orientation defaults to ```"left"```
    "showLabels": true
 }
 ```
+<a name="series.animate" href="#series.animate">#</a> series.<b>animate</b>
+
 <a name="series.data" href="#series.data">#</a> series.<b>data</b>
 
 <a name="series.tooltipSuffix" href="#series.tooltipSuffix">#</a> series.<b>tooltipSuffix</b>
