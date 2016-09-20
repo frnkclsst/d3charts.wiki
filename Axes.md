@@ -1,3 +1,5 @@
+An x-axis and an y-axis are shown by default in all chart types, but the pie chart. 
+
 ## xAxis
 
 ```json
@@ -19,7 +21,9 @@
 
 <a name="xAxis.gridlines" href="#xAxis.gridlines">#</a> xAxis.<b>gridlines</b>
 
-Specifies if gridlines need to be drawn:
+Gridlines are collections of horizontal and/or vertical lines that divide a chart into a grid. This makes it easier for users to read values on the chart. 
+
+The ```gridline``` can take the following values:
 * ```"none"``` - no gridlines are drawn
 * ```"minor"``` - not implemented yet
 * ```"major"``` - a gridline is drawn on every tickmark
