@@ -8,3 +8,7 @@ Tooltips appears when hovering over a point in a series. By default, the tooltip
    "showPercent": false
 }
 ```
+
+<a name="tooltip.title" href="#tooltip.title">#</a> tooltip.<b>title</b>
+
+<a name="tooltip.showPercent" href="#tooltip.showPercent">#</a> tooltip.<b>showPercent</b>
