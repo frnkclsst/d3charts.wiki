@@ -1,0 +1,37 @@
+
+```
+"series": {
+   "animate": false,
+   "data": [{
+      "name": "Rainfall",
+      "data": [49.94, 71.53, 106.40],
+      "tooltipSuffix": " mm",
+      "tooltipPointFormat": ".2f"
+   },
+   {
+      "name": "Temperature",
+      "data": [7.0, 6.9, 9.5],
+      "tooltipSuffix": " °C",
+      "tooltipPointFormat": ".1f"
+   }],
+   "showLabels": true
+}
+```
+<a name="series.animate" href="#series.animate">#</a> series.<b>animate</b>
+
+Boolean that specifies if the chart is animated of not. By default, your chart will be animated.
+
+<a name="series.data" href="#series.data">#</a> series.<b>data</b>
+
+<a name="series.tooltipSuffix" href="#series.tooltipSuffix">#</a> series.<b>tooltipSuffix</b>
+
+<a name="series.tooltipPointFormat" href="#series.tooltipPointFormat">#</a> series.<b>tooltipPointFormat</b>
+
+Formats the value that is displayed in the tooltip. Allowed values are:
+* strings: ``"`%s"```
+* numbers: see [d3.format](https://github.com/d3/d3-3.x-api-reference/blob/master/Formatting.md#d3_format)
+* time: see [d3.time.format](https://github.com/d3/d3-3.x-api-reference/blob/master/Time-Formatting#format)
+
+<a name="series.showLabels" href="#series.showLabels">#</a> series.<b>showLabels</b>
+
+Shows labels with the value on the chart. Currently only implemented for Column charts
