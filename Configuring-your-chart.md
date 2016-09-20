@@ -10,15 +10,15 @@
 
 <a name="canvas.height" href="#canvas.height">#</a> canvas.<b>height</b>
 
-The height of your chart if no value is provided in your css. By default, the height is taken from your css.
+If no value is provided in your css, the value specified will be the height of your chart. By default, the height is taken from your css.
 
 <a name="canvas.padding" href="#canvas.padding">#</a> canvas.<b>padding</b>
 
-The padding of the plotarea. 
+Padding of the plotarea. 
 
 <a name="canvas.width" href="#canvas.width">#</a> canvas.<b>width</b>
 
-The width of your chart if no value is provided in your css. By default, the width is taken from your css.
+If no value is provided in your css, the value specified will be the width of your chart. By default, the width is taken from your css.
 
 ## Categories
 
@@ -30,7 +30,7 @@ The width of your chart if no value is provided in your css. By default, the wid
 ``` 
 <a name="categories.format" href="#categories.format">#</a> categories.<b>format</b>
 
-Specifies how incoming values are formatted:
+Specifies the format of incoming values:
 * ```%s``` - for strings
 * ```%n``` - for numbers
 * [d3.time.format](https://github.com/d3/d3-3.x-api-reference/blob/master/Time-Formatting.md) - for time
@@ -57,6 +57,11 @@ Specifies how incoming values are formatted:
 <a name="xAxis.format" href="#xAxis.format">#</a> xAxis.<b>format</b>
 
 <a name="xAxis.gridlines" href="#xAxis.gridlines">#</a> xAxis.<b>gridlines</b>
+
+Specifies if gridlines need to be drawn:
+* ´´´none´´´ - no gridlines are drawn
+* ´´´minor´´´ - not implemented yet
+* ´´´major´´´
 
 <a name="xAxis.labels" href="#xAxis.labels">#</a> xAxis.<b>labels</b>
 
