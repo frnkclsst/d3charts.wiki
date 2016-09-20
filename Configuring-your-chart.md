@@ -228,6 +228,6 @@ Aligns to title inside the title area. Possible values for the ```align``` attri
 
 ## Tooltip
 
-The tooltip appears when hovering over a point in a series. By default, the tooltip shows a title, the name of the serie and the value of the point.
+Tooltips appears when hovering over a point in a series. By default, the tooltip shows a title, the name of the serie and the value of the point.
 
 ![tooltip](http://www.frankclosset.be/d3/tooltip-example.png)
