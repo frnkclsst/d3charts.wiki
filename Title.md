@@ -1,0 +1,23 @@
+The title is displayed at the top of the chart. Optionally, you can add a subtitle always shown beneath it.
+
+```json
+"title": {
+   "align": "center",
+   "height": 50,
+   "margin": 15,
+   "subtitle": "Source: wikipedia.org",
+   "text": "Population Growth per Region"
+}
+```
+
+<a name="title.align" href="#title.align">#</a> title.<b>align</b>
+
+Aligns to title inside the title area. Possible values for the ```align``` attribute are ```left```, ```center``` and ```right```, and defaults to ```center``` if no value is provided.
+
+<a name="title.height" href="#title.height">#</a> title.<b>height</b>
+
+<a name="title.margin" href="#title.margin">#</a> title.<b>margin</b>
+
+<a name="title.subtitle" href="#title.subtitle">#</a> title.<b>subtitle</b>
+
+<a name="title.text" href="#title.text">#</a> title.<b>text</b>
