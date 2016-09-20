@@ -41,6 +41,8 @@ Specifies the format of the values specified in the ```data``` property:
 
 <a name="categories.data" href="#categories.data">#</a> categories.<b>data</b>
 
+An array of values that will be bound to the <b>categorized</b> axis.
+
 ## xAxis
 
 ```json
