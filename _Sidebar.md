@@ -1,5 +1,5 @@
 ### Getting Started
-- [Introduction](https://github.com/frnkclsst/d3charts/wiki/Introduction)
+- [Supported Chart Types](https://github.com/frnkclsst/d3charts/wiki/Supported-Chart-Types)
 - [Your First Chart](https://github.com/frnkclsst/d3charts/wiki/Your-First-Chart)
 
 ### Configuring your chart
