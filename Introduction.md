@@ -1,4 +1,5 @@
 D3Charts supports the following chart types
+* [Line charts](https://github.com/frnkclsst/d3charts/wiki/Introduction#line-charts)
 
 ## Line Charts
 
