@@ -34,7 +34,7 @@ Specifies the ```width``` of your ```canvas```. By default, the ```width``` is d
 ``` 
 <a name="categories.format" href="#categories.format">#</a> categories.<b>format</b>
 
-Specifies the format of incoming values:
+Specifies the format of the values specified in the ```data``` property:
 * ```"%s"``` - for strings
 * ```"%n"``` - for numbers
 * [d3.time.format](https://github.com/d3/d3-3.x-api-reference/blob/master/Time-Formatting.md) - for time
