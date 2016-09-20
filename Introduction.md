@@ -20,12 +20,6 @@ D3Charts supports the following chart types
 
 ![Area Chart - Basic](http://www.frankclosset.be/d3/area-stepbefore.png)
 
-## Line Charts
-
-### Basic
-
-![Line Chart - Basic](http://www.frankclosset.be/d3/line-basic.png)
-
 ## Bar Charts
 
 ### Basic
@@ -40,10 +34,16 @@ D3Charts supports the following chart types
 
 ![Column Chart - Basic](http://www.frankclosset.be/d3/column-basic.png)
 
-## Pie Charts
-
-![Pie Chart - Basic](http://www.frankclosset.be/d3/pie-basic.png)
-
 ## Donut Charts
 
 ![Donut Chart - Basic](http://www.frankclosset.be/d3/donut-basic.png)
+
+## Line Charts
+
+### Basic
+
+![Line Chart - Basic](http://www.frankclosset.be/d3/line-basic.png)
+
+## Pie Charts
+
+![Pie Chart - Basic](http://www.frankclosset.be/d3/pie-basic.png)
