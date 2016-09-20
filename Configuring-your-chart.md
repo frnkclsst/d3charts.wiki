@@ -12,7 +12,7 @@ The ```canvas``` is the area onto which your chart will be drawn. It contains a 
 
 <a name="canvas.height" href="#canvas.height">#</a> canvas.<b>height</b>
 
-If no value is provided in your css, the value specified will be the height of your chart. By default, the height is taken from your css.
+Specifies the ```height``` of your ```canvas```. By default, the ```height``` is defined and taken from your css, otherwise this value will be taken instead.
 
 <a name="canvas.padding" href="#canvas.padding">#</a> canvas.<b>padding</b>
 
@@ -22,7 +22,7 @@ If no value is provided, a default value of 50px will be used.
 
 <a name="canvas.width" href="#canvas.width">#</a> canvas.<b>width</b>
 
-If no value is provided in your css, the value specified will be the width of your chart. By default, the width is taken from your css.
+Specifies the ```width``` of your ```canvas```. By default, the ```width``` is defined and taken from your css, otherwise this value will be taken instead.
 
 ## Categories
 
