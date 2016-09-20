@@ -1,3 +1,4 @@
+### Documentation
 - [Introduction](https://github.com/frnkclsst/d3charts/wiki/Introduction)
 - [Your First Chart](https://github.com/frnkclsst/d3charts/wiki/Your-First-Chart)
 - [Configuring your chart](https://github.com/frnkclsst/d3charts/wiki/Configuring-your-chart)
