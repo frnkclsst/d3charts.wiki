@@ -84,9 +84,9 @@ If no value is specified for the ```orient``` property, the orientation defaults
 Aligns the title of the axis. By default, the title will be centered.
 
 Allowed values are:
-* ```left```
-* ```center```
-* ```right```
+* ```"left"```
+* ```"center"```
+* ```"right"```
 
 <a name="xAxis.title.text" href="#xAxis.title.text">#</a> xAxis.<b>title.text</b>
 
@@ -142,18 +142,18 @@ If <i>orientation</i> is not specified, the orientation defaults to ```"left"```
 
 <a name="linechart.interpolation" href="#linechart.interpolation">#</a> linechart.<b>interpolation</b>
 
-* ```linear``` - piecewise linear segments, as in a polyline.
-* ```linear-closed``` - close the linear segments to form a polygon.
-* ```step-before``` - alternate between vertical and horizontal segments, as in a step function.
-* ```step-after``` - alternate between horizontal and vertical segments, as in a step function.
-* ```basis``` - a B-spline, with control point duplication on the ends.
-* ```basis-open``` - an open B-spline; may not intersect the start or end.
-* ```basis-closed``` - a closed B-spline, as in a loop.
-* ```bundle``` - equivalent to basis, except the tension parameter is used to straighten the spline.
-* ```cardinal``` - a Cardinal spline, with control point duplication on the ends.
-* ```cardinal-open``` - an open Cardinal spline; may not intersect the start or end, but will intersect other control points.
-* ```cardinal-closed``` - a closed Cardinal spline, as in a loop.
-* ```monotone``` - cubic interpolation that preserves monotonicity in y.
+* ```"linear"``` - piecewise linear segments, as in a polyline.
+* ```"linear-closed"``` - close the linear segments to form a polygon.
+* ```"step-before"``` - alternate between vertical and horizontal segments, as in a step function.
+* ```"step-after"``` - alternate between horizontal and vertical segments, as in a step function.
+* ```"basis"``` - a B-spline, with control point duplication on the ends.
+* ```"basis-open"``` - an open B-spline; may not intersect the start or end.
+* ```"basis-closed"``` - a closed B-spline, as in a loop.
+* ```"bundle"``` - equivalent to basis, except the tension parameter is used to straighten the spline.
+* ```"cardinal"``` - a Cardinal spline, with control point duplication on the ends.
+* ```"cardinal-open"``` - an open Cardinal spline; may not intersect the start or end, but will intersect other control points.
+* ```"cardinal-closed"``` - a closed Cardinal spline, as in a loop.
+* ```"monotone"``` - cubic interpolation that preserves monotonicity in y.
 
 <a name="linechart.showMarkers" href="#linechart.showMarkers">#</a> linechart.<b>showMarkers</b>
 
@@ -186,7 +186,7 @@ If <i>orientation</i> is not specified, the orientation defaults to ```"left"```
 <a name="series.tooltipPointFormat" href="#series.tooltipPointFormat">#</a> series.<b>tooltipPointFormat</b>
 
 Formats the value that is displayed in the tooltip. Allowed values are:
-* strings: ```%s```
+* strings: ``"`%s"```
 * numbers: see [d3.format](https://github.com/d3/d3-3.x-api-reference/blob/master/Formatting.md#d3_format)
 * time: see [d3.time.format](https://github.com/d3/d3-3.x-api-reference/blob/master/Time-Formatting#format)
 
