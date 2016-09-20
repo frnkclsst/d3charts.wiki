@@ -1,5 +1,9 @@
 D3Charts supports the following chart types
+* [Area charts](https://github.com/frnkclsst/d3charts/wiki/Introduction#area-charts)
+* [Bar charts](https://github.com/frnkclsst/d3charts/wiki/Introduction#bar-charts)
+* [Column charts](https://github.com/frnkclsst/d3charts/wiki/Introduction#column-charts)
 * [Line charts](https://github.com/frnkclsst/d3charts/wiki/Introduction#line-charts)
+* [Pie charts](https://github.com/frnkclsst/d3charts/wiki/Introduction#pie-charts)
 
 ## Line Charts
 
