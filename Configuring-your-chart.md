@@ -179,6 +179,8 @@ If <i>orientation</i> is not specified, the orientation defaults to ```"left"```
 ```
 <a name="series.animate" href="#series.animate">#</a> series.<b>animate</b>
 
+Boolean that specifies if the chart is animated of not. By default, no animation is added to the chart.
+
 <a name="series.data" href="#series.data">#</a> series.<b>data</b>
 
 <a name="series.tooltipSuffix" href="#series.tooltipSuffix">#</a> series.<b>tooltipSuffix</b>
