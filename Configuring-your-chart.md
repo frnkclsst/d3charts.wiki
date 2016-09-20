@@ -1,5 +1,7 @@
 ## Canvas
 
+The ```Canvas``` area contain a title, a legend and a plot area.
+
 ```
 "canvas": {
    "height": 300,
