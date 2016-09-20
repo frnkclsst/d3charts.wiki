@@ -8,6 +8,8 @@ D3Charts supports the following chart types
 
 ## Area Charts
 
+An area chart is similar to a line chart, but it fills the area underneath the line.
+
 ### Basic
 
 ![Area Chart - Basic](http://www.frankclosset.be/d3/area-basic.png)
