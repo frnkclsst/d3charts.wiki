@@ -140,6 +140,8 @@ If <i>orientation</i> is not specified, the orientation defaults to ```"left"```
 ```
 <a name="linechart.fillArea" href="#linechart.fillArea">#</a> linechart.<b>fillArea</b>
 
+Boolean that specifies whether the area underneath the chart needs to be fiiled or not. By default, the area will not be filled.
+
 <a name="linechart.interpolation" href="#linechart.interpolation">#</a> linechart.<b>interpolation</b>
 
 * ```"linear"``` - piecewise linear segments, as in a polyline.
