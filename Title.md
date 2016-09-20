@@ -16,6 +16,8 @@ Aligns to title inside the title area. Possible values for the ```align``` prope
 
 <a name="title.height" href="#title.height">#</a> title.<b>height</b>
 
+Specifies the height of the title area in pixels.
+
 <a name="title.margin" href="#title.margin">#</a> title.<b>margin</b>
 
 <a name="title.subtitle" href="#title.subtitle">#</a> title.<b>subtitle</b>
