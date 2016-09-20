@@ -35,8 +35,8 @@ Specifies the ```width``` of your ```canvas```. By default, the ```width``` is d
 <a name="categories.format" href="#categories.format">#</a> categories.<b>format</b>
 
 Specifies the format of incoming values:
-* ```%s``` - for strings
-* ```%n``` - for numbers
+* ```"%s"``` - for strings
+* ```"%n"``` - for numbers
 * [d3.time.format](https://github.com/d3/d3-3.x-api-reference/blob/master/Time-Formatting.md) - for time
 
 <a name="categories.data" href="#categories.data">#</a> categories.<b>data</b>
@@ -63,9 +63,9 @@ Specifies the format of incoming values:
 <a name="xAxis.gridlines" href="#xAxis.gridlines">#</a> xAxis.<b>gridlines</b>
 
 Specifies if gridlines need to be drawn:
-* ```none``` - no gridlines are drawn
-* ```minor``` - not implemented yet
-* ```major``` - a gridline is drawn on every tickmark
+* ```"none"``` - no gridlines are drawn
+* ```"minor"``` - not implemented yet
+* ```"major"``` - a gridline is drawn on every tickmark
 
 <a name="xAxis.labels" href="#xAxis.labels">#</a> xAxis.<b>labels</b>
 
