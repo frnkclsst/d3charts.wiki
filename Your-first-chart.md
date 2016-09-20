@@ -53,9 +53,3 @@ Draw your chart
 <b>Result</b>
 
 ![Example](http://www.frankclosset.be/d3/getting-started-example.png)
-
-
-
-## Chart settings
-
-See [Chart Settings](Chart Settings)
