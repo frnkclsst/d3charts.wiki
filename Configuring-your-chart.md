@@ -181,7 +181,7 @@ Boolean that specifies whether the area underneath the chart needs to be fiiled 
 ```
 <a name="series.animate" href="#series.animate">#</a> series.<b>animate</b>
 
-Boolean that specifies if the chart is animated of not. By default, no animation is added to the chart.
+Boolean that specifies if the chart is animated of not. By default, your chart will be animated.
 
 <a name="series.data" href="#series.data">#</a> series.<b>data</b>
 
