@@ -59,9 +59,9 @@ Specifies the format of incoming values:
 <a name="xAxis.gridlines" href="#xAxis.gridlines">#</a> xAxis.<b>gridlines</b>
 
 Specifies if gridlines need to be drawn:
-* ´´´none´´´ - no gridlines are drawn
-* ´´´minor´´´ - not implemented yet
-* ´´´major´´´
+* ```none``` - no gridlines are drawn
+* ```minor``` - not implemented yet
+* ```major```
 
 <a name="xAxis.labels" href="#xAxis.labels">#</a> xAxis.<b>labels</b>
 
