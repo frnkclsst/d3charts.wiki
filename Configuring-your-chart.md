@@ -1,6 +1,6 @@
 ## Canvas
 
-The ```canvas``` is the area onto which your chart will be drawn. It contains a title, a legend and a plot area.
+The ```canvas``` is the area onto which your chart will be drawn. It can contain a title, a legend and a plot area.
 
 ```
 "canvas": {
