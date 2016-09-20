@@ -3,9 +3,9 @@
 - [Your First Chart](https://github.com/frnkclsst/d3charts/wiki/Your-First-Chart)
 
 ### Configuring your chart
+- [Axis](https://github.com/frnkclsst/d3charts/wiki/Axis)
 - [Canvas](https://github.com/frnkclsst/d3charts/wiki/Canvas)
 - [Categories](https://github.com/frnkclsst/d3charts/wiki/Categories)
-- [Axis](https://github.com/frnkclsst/d3charts/wiki/Axis)
 - [Line Chart](https://github.com/frnkclsst/d3charts/wiki/Line-Chart)
 - [Series](https://github.com/frnkclsst/d3charts/wiki/Series)
 - [Title](https://github.com/frnkclsst/d3charts/wiki/Title)
