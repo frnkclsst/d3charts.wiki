@@ -61,7 +61,7 @@ Allowed values are:
       "rotate": 0
    },
    "orient": "left",
-   "tickmarks": false
+   "tickmarks": false,
    "title": {
       "text": "Population",
       "valign": "top"
