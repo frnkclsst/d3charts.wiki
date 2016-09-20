@@ -1,5 +1,3 @@
-## Your first chart
-
 <b>Steps</b>
 
 Reference the JavaScript files in the ```<head>``` section of your web page.
