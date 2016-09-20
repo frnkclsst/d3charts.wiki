@@ -12,7 +12,7 @@ The title is always displayed at the top of the chart. Optionally, you can also 
 
 <a name="title.align" href="#title.align">#</a> title.<b>align</b>
 
-Aligns to title inside the title area. Possible values for the ```align``` property are ```"left"```, ```"center"``` and ```"right"```, and defaults to ```center``` if no value is provided.
+Aligns to title inside the title area. Possible values for the ```align``` property are ```"left"```, ```"center"``` and ```"right"```, and defaults to ```"center"``` if no value is provided.
 
 <a name="title.height" href="#title.height">#</a> title.<b>height</b>
 
