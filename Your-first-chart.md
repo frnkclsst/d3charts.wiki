@@ -3,6 +3,7 @@
 Reference the JavaScript files in the ```<head>``` section of your web page.
 
 ```js
+<script src="js/d3.min.js" charset="utf-8"></script>
 <script src="js/d3.charts.js"></script>
 ```
 
