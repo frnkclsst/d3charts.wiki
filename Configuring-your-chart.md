@@ -65,15 +65,13 @@ Specifies the format of incoming values:
 Specifies if gridlines need to be drawn:
 * ```none``` - no gridlines are drawn
 * ```minor``` - not implemented yet
-* ```major```
+* ```major``` - a gridline is drawn on every tickmark
 
 <a name="xAxis.labels" href="#xAxis.labels">#</a> xAxis.<b>labels</b>
 
 <a name="xAxis.orient" href="#xAxis.orient">#</a> xAxis.<b>orient</b>
 
-If orientation is specified, if sets the position of the Axis.
-
-The following orientations are supported:
+If orientation is specified, it sets the position of the Axis.The following orientations are supported:
 * ```"top"``` - horizontal axis with ticks above the domain path
 * ```"bottom"``` - horizontal axis with ticks below the domain path
 
