@@ -1,4 +1,4 @@
-The title is displayed at the top of the chart. Optionally, you can add a subtitle always shown beneath it.
+The title is always displayed at the top of the chart. Optionally, you can also add a subtitle which will be shown beneath it.
 
 ```json
 "title": {
