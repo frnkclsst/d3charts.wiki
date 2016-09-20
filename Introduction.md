@@ -2,14 +2,9 @@ D3Charts supports the following chart types
 * [Area charts](https://github.com/frnkclsst/d3charts/wiki/Introduction#area-charts)
 * [Bar charts](https://github.com/frnkclsst/d3charts/wiki/Introduction#bar-charts)
 * [Column charts](https://github.com/frnkclsst/d3charts/wiki/Introduction#column-charts)
+* [Donut charts](https://github.com/frnkclsst/d3charts/wiki/Introduction#donut-charts)
 * [Line charts](https://github.com/frnkclsst/d3charts/wiki/Introduction#line-charts)
 * [Pie charts](https://github.com/frnkclsst/d3charts/wiki/Introduction#pie-charts)
-
-## Line Charts
-
-### Basic
-
-![Line Chart - Basic](http://www.frankclosset.be/d3/line-basic.png)
 
 ## Area Charts
 
@@ -24,6 +19,12 @@ D3Charts supports the following chart types
 ### Step Before
 
 ![Area Chart - Basic](http://www.frankclosset.be/d3/area-stepbefore.png)
+
+## Line Charts
+
+### Basic
+
+![Line Chart - Basic](http://www.frankclosset.be/d3/line-basic.png)
 
 ## Bar Charts
 
