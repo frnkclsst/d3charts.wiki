@@ -71,11 +71,11 @@ Specifies if gridlines need to be drawn:
 
 <a name="xAxis.orient" href="#xAxis.orient">#</a> xAxis.<b>orient</b>
 
-If orientation is specified, it sets the position of the Axis.The following orientations are supported:
+Specifies the position of the Axis. The following orientations for an x-axis are supported:
 * ```"top"``` - horizontal axis with ticks above the domain path
 * ```"bottom"``` - horizontal axis with ticks below the domain path
 
-If <i>orientation</i> is not specified, the orientation defaults to ```"bottom"```.
+If no value is specified for the ```orient``` property, the orientation defaults to ```"bottom"```.
 
 <a name="xAxis.tickmarks" href="#xAxis.tickmarks">#</a> xAxis.<b>tickmarks</b>
 
