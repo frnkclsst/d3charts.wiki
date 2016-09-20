@@ -1,3 +1,5 @@
+D3Charts supports the following chart types
+
 ## Line Charts
 
 ### Basic
