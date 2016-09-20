@@ -22,6 +22,8 @@ D3Charts supports the following chart types
 
 ## Bar Charts
 
+A bar chart displays data as horizontal bars. It behaves the same way as column charts, only the x- and y-axis are switched.
+
 ### Basic
 
 ![Bar Chart - Basic](http://www.frankclosset.be/d3/bar-basic.png)
@@ -31,6 +33,8 @@ D3Charts supports the following chart types
 ![Bar Chart - Basic](http://www.frankclosset.be/d3/bar-negative-stack.png)
 
 ## Column Charts
+
+A column chart displays data as vertical bars.
 
 ![Column Chart - Basic](http://www.frankclosset.be/d3/column-basic.png)
 
