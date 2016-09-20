@@ -1,4 +1,4 @@
-## Creating charts
+## Your first chart
 
 <b>Steps</b>
 
