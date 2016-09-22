@@ -4,9 +4,9 @@ An x-axis and an y-axis are shown by default in all chart types, but the pie cha
 
 ```json
 "xAxis": {
-   "format": "%",
    "gridlines": "none",
    "labels": {
+      "format": "%",
       "rotate": 0
    },
    "orient": "top",
@@ -17,7 +17,6 @@ An x-axis and an y-axis are shown by default in all chart types, but the pie cha
    }
 }
 ```
-<a name="xAxis.format" href="#xAxis.format">#</a> xAxis.<b>format</b>
 
 <a name="xAxis.gridlines" href="#xAxis.gridlines">#</a> xAxis.<b>gridlines</b>
 
@@ -28,7 +27,7 @@ The ```gridline``` can take the following values:
 * ```"minor"``` - not implemented yet
 * ```"major"``` - a gridline is drawn on every tickmark
 
-<a name="xAxis.labels" href="#xAxis.labels">#</a> xAxis.<b>labels</b>
+<a name="xAxis.labels.format" href="#xAxis.labels.format">#</a> xAxis.<b>labels.format</b>
 
 <a name="xAxis.orient" href="#xAxis.orient">#</a> xAxis.<b>orient</b>
 
@@ -55,9 +54,9 @@ Allowed values are:
 
 ```json
 "yAxis": {
-   "format": "%",
    "gridlines": "none",
    "labels": {
+      "format": "%",
       "rotate": 0
    },
    "orient": "left",
@@ -68,11 +67,12 @@ Allowed values are:
    }
 }
 ```
-<a name="yAxis.format" href="#yAxis.format">#</a> yAxis.<b>format</b>
 
 <a name="yAxis.gridlines" href="#yAxis.gridlines">#</a> yAxis.<b>gridlines</b>
 
 <a name="yAxis.labels" href="#yAxis.labels">#</a> yAxis.<b>labels</b>
+
+<a name="yAxis.labels.format" href="#yAxis.labels.format">#</a> yAxis.<b>labels.format</b>
 
 <a name="yAxis.orient" href="#yAxis.orient">#</a> yAxis.<b>orient</b>
 
