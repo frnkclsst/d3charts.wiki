@@ -32,7 +32,7 @@ The ```gridline``` can take the following values:
 
 <a name="xAxis.orient" href="#xAxis.orient">#</a> xAxis.<b>orient</b>
 
-Specifies the position of the Axis. 
+Specifies the position of the axis. 
 
 The following orientations are supported for an x-axis :
 * ```"top"``` - horizontal axis with ticks above the domain path
