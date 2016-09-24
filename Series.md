@@ -19,7 +19,7 @@
 ```
 <a name="series.animate" href="#series.animate">#</a> series.<b>animate</b>
 
-Boolean that specifies if the chart is animated of not. By default, your chart will be animated.
+Specifies whether the chart will be animated of not. By default, your chart will be animated.
 
 <a name="series.data" href="#series.data">#</a> series.<b>data</b>
 
