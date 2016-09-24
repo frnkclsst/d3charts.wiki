@@ -18,7 +18,6 @@
 - [Line charts](https://github.com/frnkclsst/d3charts/wiki/line-charts)
 - [Pie charts](https://github.com/frnkclsst/d3charts/wiki/pie-charts)
 
-### Styling your chart
-- [Styling your chart](https://github.com/frnkclsst/d3charts/wiki/Styling-your-chart)
+### [Styling your chart](https://github.com/frnkclsst/d3charts/wiki/Styling-your-chart)
 
 ### [Roadmap](https://github.com/frnkclsst/d3charts/wiki/Roadmap)
