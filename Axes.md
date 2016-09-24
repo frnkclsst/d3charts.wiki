@@ -1,4 +1,6 @@
-An x-axis and an y-axis are shown by default in all chart types, but the pie chart. You can have maximum 2 axes per axis type. If you have dual axes with a different scale defined, it's important that its ```name``` matches the name defined on a serie.
+An x-axis and an y-axis are shown by default in all chart types, but the pie chart. 
+
+You can have maximum 2 axes per axis type. If you have dual axes with a different scale defined, it's important that its ```name``` matches the name defined on a serie.
 
 ```json
 "xAxis": {
