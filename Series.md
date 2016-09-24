@@ -23,6 +23,8 @@ Specifies whether the chart will be animated of not. By default, your chart will
 
 <a name="series.data" href="#series.data">#</a> series.<b>data</b>
 
+Array of data points that need to be be visualized
+
 <a name="series.tooltipSuffix" href="#series.tooltipSuffix">#</a> series.<b>tooltipSuffix</b>
 
 <a name="series.tooltipPointFormat" href="#series.tooltipPointFormat">#</a> series.<b>tooltipPointFormat</b>
