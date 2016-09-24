@@ -51,4 +51,4 @@ Draw your chart
 
 <b>Result</b>
 
-![Example](http://www.frankclosset.be/d3/getting-started-example.png)
+![Example](http://www.frankclosset.be/d3/your-first-chart.png)
