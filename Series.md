@@ -27,6 +27,8 @@ Array of data points that need to be be visualized
 
 <a name="series.tooltipSuffix" href="#series.tooltipSuffix">#</a> series.<b>tooltipSuffix</b>
 
+Suffix that will be added to the data point when displayed in the tooltip.
+
 <a name="series.tooltipPointFormat" href="#series.tooltipPointFormat">#</a> series.<b>tooltipPointFormat</b>
 
 Formats the value that is displayed in the tooltip. Allowed values are:
