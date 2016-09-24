@@ -20,6 +20,12 @@ Specifies the height of the title area in pixels.
 
 <a name="title.margin" href="#title.margin">#</a> title.<b>margin</b>
 
+Additional margin that will be added in front of the title when the ```align``` equals ```left```, or to the right when the ```align``` property equals ```right```. 
+
 <a name="title.subtitle" href="#title.subtitle">#</a> title.<b>subtitle</b>
 
+Subtitle which will be shown beneath the main title.
+
 <a name="title.text" href="#title.text">#</a> title.<b>text</b>
+
+Title text.
