@@ -1,5 +1,5 @@
 ### Getting Started 
-- [Contribute](https://github.com/frnkclsst/d3charts/wiki/Contribute)
+- [Install](https://github.com/frnkclsst/d3charts/wiki/Install)
 - [Your First Chart](https://github.com/frnkclsst/d3charts/wiki/Your-First-Chart)
 
 ### Configuring your chart
