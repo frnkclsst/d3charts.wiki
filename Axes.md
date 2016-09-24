@@ -17,7 +17,7 @@ An x-axis and an y-axis are shown by default in all chart types, but the pie cha
 }
 ```
 
-<a name="xAxis.gridlines" href="#xAxis.gridlines">#</a> xAxis.<b>gridlines</b>
+<a name="[xAxis|yAxis].gridlines" href="#[xAxis|yAxis].gridlines">#</a> [xAxis|yAxis].<b>gridlines</b>
 
 Gridlines are collections of horizontal and/or vertical lines that divide a chart into a grid. This makes it easier for users to read values on the chart. 
 
