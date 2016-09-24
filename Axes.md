@@ -58,6 +58,6 @@ Allowed values are:
 * ```"center"```
 * ```"right"```
 
-<a name="[xAxis | yAxis].title.text" href="#[xAxis | yAxis].title.text">#</a> xAxis.<b>title.text</b>
+<a name="[xAxis | yAxis].title.text" href="#[xAxis | yAxis].title.text">#</a> [xAxis | yAxis].<b>title.text</b>
 
 <a name="yAxis.title.valign" href="#yAxis.title.valign">#</a> yAxis.<b>title.valign</b>
