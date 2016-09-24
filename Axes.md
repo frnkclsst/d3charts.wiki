@@ -30,6 +30,8 @@ The ```gridline``` can take the following values:
 
 <a name="xAxis.labels.rotate" href="#xAxis.labels.rotate">#</a> xAxis.<b>labels.rotate</b>
 
+<a name="xAxis.name" href="#xAxis.name">#</a> xAxis.<b>name</b>
+
 <a name="xAxis.orient" href="#xAxis.orient">#</a> xAxis.<b>orient</b>
 
 Specifies the position of the axis. 
