@@ -17,7 +17,7 @@ An x-axis and an y-axis are shown by default in all chart types, but the pie cha
 }
 ```
 
-<a name="[xAxis|yAxis].gridlines" href="#[xAxis|yAxis].gridlines">#</a> [xAxis|yAxis].<b>gridlines</b>
+<a name="[xAxis | yAxis].gridlines" href="#[xAxis | yAxis.gridlines">#</a> [xAxis | yAxis.<b>gridlines</b>
 
 Gridlines are collections of horizontal and/or vertical lines that divide a chart into a grid. This makes it easier for users to read values on the chart. 
 
@@ -26,13 +26,13 @@ The ```gridline``` can take the following values:
 * ```"minor"``` - not implemented yet
 * ```"major"``` - a gridline is drawn on every tickmark
 
-<a name="xAxis.labels.format" href="#xAxis.labels.format">#</a> xAxis.<b>labels.format</b>
+<a name="[xAxis | yAxis].labels.format" href="#[xAxis | yAxis].labels.format">#</a> [xAxis | yAxis].<b>labels.format</b>
 
-<a name="xAxis.labels.rotate" href="#xAxis.labels.rotate">#</a> xAxis.<b>labels.rotate</b>
+<a name="[xAxis | yAxis].labels.rotate" href="#[xAxis | yAxis].labels.rotate">#</a> [xAxis | yAxis].<b>labels.rotate</b>
 
-<a name="xAxis.name" href="#xAxis.name">#</a> xAxis.<b>name</b>
+<a name="[xAxis | yAxis].name" href="#[xAxis | yAxis].name">#</a> [xAxis | yAxis].<b>name</b>
 
-<a name="xAxis.orient" href="#xAxis.orient">#</a> xAxis.<b>orient</b>
+<a name="[xAxis | yAxis].orient" href="#[xAxis | yAxis].orient">#</a> [xAxis | yAxis].<b>orient</b>
 
 Specifies the position of the axis. 
 
@@ -47,7 +47,7 @@ The following orientations are supported for an y-axis:
 
 If no value is specified for the ```orient``` property, the orientation defaults to ```"bottom"```.
 
-<a name="xAxis.tickmarks" href="#xAxis.tickmarks">#</a> xAxis.<b>tickmarks</b>
+<a name="[xAxis | yAxis].tickmarks" href="#[xAxis | yAxis].tickmarks">#</a> [xAxis | yAxis].<b>tickmarks</b>
 
 <a name="xAxis.title.align" href="#xAxis.title.align">#</a> xAxis.<b>title.align</b>
 
@@ -58,6 +58,6 @@ Allowed values are:
 * ```"center"```
 * ```"right"```
 
-<a name="xAxis.title.text" href="#xAxis.title.text">#</a> xAxis.<b>title.text</b>
+<a name="[xAxis | yAxis].title.text" href="#[xAxis | yAxis].title.text">#</a> xAxis.<b>title.text</b>
 
 <a name="yAxis.title.valign" href="#yAxis.title.valign">#</a> yAxis.<b>title.valign</b>
