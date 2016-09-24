@@ -1,5 +1,4 @@
 ### Getting Started
-- [Supported Chart Types](https://github.com/frnkclsst/d3charts/wiki/Supported-Chart-Types)
 - [Your First Chart](https://github.com/frnkclsst/d3charts/wiki/Your-First-Chart)
 
 ### Configuring your chart
@@ -10,6 +9,9 @@
 - [Series](https://github.com/frnkclsst/d3charts/wiki/Series)
 - [Title](https://github.com/frnkclsst/d3charts/wiki/Title)
 - [Tooltip](https://github.com/frnkclsst/d3charts/wiki/Tooltip)
+
+### Supported Chart Types
+- [Supported Chart Types](https://github.com/frnkclsst/d3charts/wiki/Supported-Chart-Types)
 
 ### Styling your chart
 - [Styling your chart](https://github.com/frnkclsst/d3charts/wiki/Styling-your-chart)
