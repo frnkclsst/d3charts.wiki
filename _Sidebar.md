@@ -10,8 +10,13 @@
 - [Title](https://github.com/frnkclsst/d3charts/wiki/Title)
 - [Tooltip](https://github.com/frnkclsst/d3charts/wiki/Tooltip)
 
-### Supported Chart Types
-- [Supported Chart Types](https://github.com/frnkclsst/d3charts/wiki/Supported-Chart-Types)
+### [Supported Chart Types](https://github.com/frnkclsst/d3charts/wiki/Supported-Chart-Types)
+- [Area charts](https://github.com/frnkclsst/d3charts/wiki/area-charts)
+- [Bar charts](https://github.com/frnkclsst/d3charts/wiki/bar-charts)
+- [Column charts](https://github.com/frnkclsst/d3charts/wiki/column-charts)
+- [Donut charts](https://github.com/frnkclsst/d3charts/wiki/donut-charts)
+- [Line charts](https://github.com/frnkclsst/d3charts/wiki/line-charts)
+- [Pie charts](https://github.com/frnkclsst/d3charts/wiki/pie-charts)
 
 ### Styling your chart
 - [Styling your chart](https://github.com/frnkclsst/d3charts/wiki/Styling-your-chart)
