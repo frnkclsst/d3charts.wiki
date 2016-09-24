@@ -1,5 +1,4 @@
-### Getting Started
-- [Your First Chart](https://github.com/frnkclsst/d3charts/wiki/Your-First-Chart)
+### [Your First Chart](https://github.com/frnkclsst/d3charts/wiki/Your-First-Chart)
 
 ### Configuring your chart
 - [Axes](https://github.com/frnkclsst/d3charts/wiki/Axes)
