@@ -21,5 +21,4 @@
 ### Styling your chart
 - [Styling your chart](https://github.com/frnkclsst/d3charts/wiki/Styling-your-chart)
 
-### Further development
-- [Roadmap](https://github.com/frnkclsst/d3charts/wiki/Roadmap)
+### [Roadmap](https://github.com/frnkclsst/d3charts/wiki/Roadmap)
