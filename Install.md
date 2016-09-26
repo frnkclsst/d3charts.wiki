@@ -4,7 +4,7 @@
 - [NodeJS](https://nodejs.org/en/)
 - A git client, for example, Git Bash
 
-## Install
+### Install
 
 1. Open Git Bash and navigate to the folder where you want to clone the repository
 2. Run the following command 
