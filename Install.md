@@ -7,9 +7,7 @@
 ### Install
 
 1. Open Git Bash and navigate to the folder where you want to clone the repository
-2. Run the following command 
-
-```git clone https://github.com/frnkclsst/d3charts```
+2. Run the following command ```git clone https://github.com/frnkclsst/d3charts```
 
 3. Install dependencies
 
