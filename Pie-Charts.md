@@ -4,6 +4,8 @@
 
 ```json
 "piechart": {
-   "innerRadius": 0.7
+   "innerRadius": 1
 }
 ```
+
+if the ```innerRadius``` property is set to ```1```, you will get a pie chart. Any value lower than one will provide a donut chart.
