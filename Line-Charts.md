@@ -30,4 +30,4 @@ Boolean that specifies whether the area underneath the chart needs to be fiiled 
 
 <a name="linechart.showMarkers" href="#linechart.showMarkers">#</a> linechart.<b>showMarkers</b>
 
-If ```showMarkers``` is set to ```true```, a marker will be shown for each data point on the line.
+If the ```showMarkers``` property is set to ```true```, a marker will be shown for each data point on the line.
