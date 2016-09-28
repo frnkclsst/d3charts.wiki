@@ -2,8 +2,6 @@
 
 ### Settings
 
-### Settings
-
 ```json
 "piechart": {
    "innerRadius": 0.7
