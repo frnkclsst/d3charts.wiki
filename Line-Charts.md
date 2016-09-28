@@ -4,7 +4,7 @@
 
 ```
 "linechart": {
-   "fillArea": true,
+   "fillArea": false,
    "interpolation": "linear",
    "showMarkers": true
 }
