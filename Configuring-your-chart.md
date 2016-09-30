@@ -1,4 +1,4 @@
-### Areas
+### Chart areas
 
 ![Chart Areas](http://www.frankclosset.be/d3/chart-areas.png)
 
