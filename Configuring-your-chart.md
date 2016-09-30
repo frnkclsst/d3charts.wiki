@@ -1,6 +1,6 @@
 ### Areas
 
-
+![Chart Areas](http://www.frankclosset.be/d3/chart-areas.png)
 
 ### Concepts
 - [Axes](https://github.com/frnkclsst/d3charts/wiki/Axes)
