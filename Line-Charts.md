@@ -36,6 +36,7 @@ If the ```enabled``` property is set to ```true```, a marker will be shown for e
 
 <a name="linechart.markers.type" href="#linechart.markers.type">#</a> linechart.<b>markers.type</b>
 
+If the ```marker``` property is specified, it sets the symbol that is used on line charts. The default symbol is ```circle```. The following marker types are supported:
 * ```"circle"``` - a circle.
 * ```"cross"``` - a Greek cross or plus sign.
 * ```"diamond"``` - a rhombus.
