@@ -39,7 +39,7 @@ Formats the value that is displayed. Allowed values are:
 
 <a name="series.data.marker" href="#series.data.marker">#</a> series.<b>data.marker</b>
 
-If the ```marker``` property is specified, it sets the symbol that is used on line charts. The default symbol is ```circle```. The following markers are supported:
+If the ```marker``` property is specified, it sets the symbol that is used on line charts. The default symbol is ```circle```. The following marker types are supported:
 * circle - a circle.
 * cross - a Greek cross or plus sign.
 * diamond - a rhombus.
