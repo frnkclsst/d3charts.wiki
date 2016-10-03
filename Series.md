@@ -14,7 +14,10 @@
       "tooltipSuffix": " °C",
       "tooltipPointFormat": ".1f"
    }],
-   "showLabels": true
+   "labels": { 
+      "enabled": true,
+      "rotate": true
+   }
 }
 ```
 <a name="series.animate" href="#series.animate">#</a> series.<b>animate</b>
@@ -36,6 +39,10 @@ Formats the value that is displayed in the tooltip. Allowed values are:
 * numbers: see [d3.format](https://github.com/d3/d3-3.x-api-reference/blob/master/Formatting.md#d3_format)
 * time: see [d3.time.format](https://github.com/d3/d3-3.x-api-reference/blob/master/Time-Formatting#format)
 
-<a name="series.showLabels" href="#series.showLabels">#</a> series.<b>showLabels</b>
+<a name="series.labels.enabled" href="#series.labels.enabled">#</a> series.<b>labels.enabled<b>
 
 Shows labels with the value on the chart. Currently only implemented for Column charts
+
+<a name="series.labels.rotate" href="#series.labels.rotate">#</a> series.<b>labels.rotate<b>
+
+Rotates the labels
