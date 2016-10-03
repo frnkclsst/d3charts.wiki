@@ -39,7 +39,7 @@ If the ```enabled``` property is set to ```true```, a marker will be shown for e
 * ```"circle"``` - a circle.
 * ```"cross"``` - a Greek cross or plus sign.
 * ```"diamond"``` - a rhombus.
-* ```"mixed"``` - the application will decided which marker to use - default.
+* ```"mixed"``` - the application will decided which marker to use - default. TODO
 * ```"square"``` - an axis-aligned square.
 * ```"triangle-down"``` - a downward-pointing equilateral triangle.
 * ```"triangle-up"``` - an upward-pointing equilateral triangle.
