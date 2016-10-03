@@ -45,4 +45,4 @@ Shows labels with the value on the chart. Currently only implemented for Column 
 
 <a name="series.labels.rotate" href="#series.labels.rotate">#</a> series.<b>labels.rotate<b>
 
-Rotates the labels
+Rotates the labels. Only implemented for column charts
