@@ -32,7 +32,7 @@ Boolean that specifies whether the area underneath the chart needs to be fiiled 
 
 <a name="linechart.markers.enabled" href="#linechart.markers.enabled">#</a> linechart.<b>markers.enabled</b>
 
-If the ```enabled``` property is set to ```true```, a marker will be shown for each data point on the line.
+If the ```enabled``` property is set to ```true```, a marker will be shown for each data point on the line. By default, the marker the will be a circle.
 
 <a name="linechart.markers.type" href="#linechart.markers.type">#</a> linechart.<b>markers.type</b>
 
