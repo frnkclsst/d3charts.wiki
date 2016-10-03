@@ -24,7 +24,7 @@
 
 Specifies whether the chart will be animated of not. By default, your chart will be animated.
 
-<a name="series.data" href="#series.data">#</a> series.<b>data</b>
+<a name="series.data.data" href="#series.data.data">#</a> series.<b>data.data</b>
 
 Array of data points that need to be be visualized
 
