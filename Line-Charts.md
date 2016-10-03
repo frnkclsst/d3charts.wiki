@@ -28,6 +28,15 @@ Boolean that specifies whether the area underneath the chart needs to be fiiled 
 * ```"cardinal-closed"``` - a closed Cardinal spline, as in a loop.
 * ```"monotone"``` - cubic interpolation that preserves monotonicity in y.
 
-<a name="linechart.showMarkers" href="#linechart.showMarkers">#</a> linechart.<b>showMarkers</b>
+<a name="linechart.markers.enabled" href="#linechart.markers.enabled">#</a> linechart.<b>markers.enabled</b>
 
-If the ```showMarkers``` property is set to ```true```, a marker will be shown for each data point on the line.
+If the ```enabled``` property is set to ```true```, a marker will be shown for each data point on the line.
+
+<a name="linechart.markers.type" href="#linechart.markers.type">#</a> linechart.<b>markers.type</b>
+
+* ```"circle"``` - a circle.
+* ```"cross"``` - a Greek cross or plus sign.
+* ```"diamond"``` - a rhombus.
+* ```"square"``` - an axis-aligned square.
+* ```"triangle-down"``` - a downward-pointing equilateral triangle.
+* ```"triangle-up"``` - an upward-pointing equilateral triangle.
