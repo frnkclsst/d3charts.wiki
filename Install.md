@@ -6,17 +6,18 @@
 
 ### Install
 
-1. Open Git Bash and navigate to the folder where you store your git repos
-2. Run the following command ```git clone https://github.com/frnkclsst/d3charts```
+1. Open Git Bash 
+2. Navigate to the folder where you store your git repos
+3. Run the following command ```git clone https://github.com/frnkclsst/d3charts```
 
-3. Install dependencies
+4. Install dependencies
 
  ```
  npm install gulp-cli -g
  npm install
  ```
 
-4. Build and start server
+5. Build and start server
 
  ```
  gulp serve
