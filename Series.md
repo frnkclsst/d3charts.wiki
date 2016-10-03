@@ -3,16 +3,16 @@
 "series": {
    "animate": false,
    "data": [{
-      "name": "Rainfall",
       "data": [49.94, 71.53, 106.40],
-      "tooltipSuffix": " mm",
-      "tooltipPointFormat": ".2f"
+      "format": ".2f", 
+      "name": "Rainfall",
+      "suffix": " mm"
    },
    {
-      "name": "Temperature",
       "data": [7.0, 6.9, 9.5],
-      "tooltipSuffix": " °C",
-      "tooltipPointFormat": ".1f"
+      "format": ".1f",
+      "name": "Temperature",
+      "suffix": " °C"
    }],
    "labels": { 
       "enabled": true,
@@ -28,13 +28,13 @@ Specifies whether the chart will be animated of not. By default, your chart will
 
 Array of data points that need to be be visualized
 
-<a name="series.tooltipSuffix" href="#series.tooltipSuffix">#</a> series.<b>tooltipSuffix</b>
+<a name="series.data.suffix" href="#series.data.suffix">#</a> series.<b>data.suffix</b>
 
 Suffix that will be added to the data point when displayed in the tooltip.
 
-<a name="series.tooltipPointFormat" href="#series.tooltipPointFormat">#</a> series.<b>tooltipPointFormat</b>
+<a name="series.data.format" href="#series.data.format">#</a> series.<b>data.format</b>
 
-Formats the value that is displayed in the tooltip. Allowed values are:
+Formats the value that is displayed. Allowed values are:
 * strings: ``"`%s"```
 * numbers: see [d3.format](https://github.com/d3/d3-3.x-api-reference/blob/master/Formatting.md#d3_format)
 * time: see [d3.time.format](https://github.com/d3/d3-3.x-api-reference/blob/master/Time-Formatting#format)
