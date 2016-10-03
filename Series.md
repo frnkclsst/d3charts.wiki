@@ -28,16 +28,20 @@ Specifies whether the chart will be animated of not. By default, your chart will
 
 Array of data points that need to be be visualized
 
-<a name="series.data.suffix" href="#series.data.suffix">#</a> series.<b>data.suffix</b>
-
-Suffix that will be added to the data point when displayed in the tooltip.
-
 <a name="series.data.format" href="#series.data.format">#</a> series.<b>data.format</b>
 
 Formats the value that is displayed. Allowed values are:
 * strings: ``"`%s"```
 * numbers: see [d3.format](https://github.com/d3/d3-3.x-api-reference/blob/master/Formatting.md#d3_format)
 * time: see [d3.time.format](https://github.com/d3/d3-3.x-api-reference/blob/master/Time-Formatting#format)
+
+<a name="series.data.name" href="#series.data.name">#</a> series.<b>data.name</b>
+
+Unique name of the series.
+
+<a name="series.data.suffix" href="#series.data.suffix">#</a> series.<b>data.suffix</b>
+
+Suffix that will be added to the data point when displayed in the tooltip.
 
 <a name="series.labels.enabled" href="#series.labels.enabled">#</a> series.<b>labels.enabled<b>
 
