@@ -9,6 +9,7 @@ You can specify the chart size in two places: on the container ```<div>``` eleme
 </script>
 ```
 
+Size specified in your css
 ```css
 #chart {
     height: 300px;
@@ -16,6 +17,15 @@ You can specify the chart size in two places: on the container ```<div>``` eleme
     min-height: 300px;
     position: fixed;
     width: 700px;
+}
+```
+
+Size specified in your settings
+```json
+"canvas": {
+    "height": 300
+    "width": 600,
+    "padding": 20
 }
 ```
 
