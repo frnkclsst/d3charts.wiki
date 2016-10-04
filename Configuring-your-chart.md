@@ -2,7 +2,7 @@
 
 You can specify the chart size in two places: on the container ```<div>``` element, or in the settings of your chart. If you specify the size in both locations, the chart will generally defer to the size specified in the HTML / CSS.
 
-```
+```javascript
 </script>
     var chart = new frnk.UI.Charts.LineChart(settings, "#chart");
     chart.draw();
