@@ -1,17 +1,21 @@
 An area chart is similar to a line chart, but it fills the area underneath the line.
 
-You can also stack your series atop one another instead. In this case, the values at the x-axis are summed. 
-
-Stacked area charts also support 100% stacking. In this case, each value is re-scaled in order to add up to 100%. 
-
 ### Basic
 
 ![Area Chart - Basic](http://www.frankclosset.be/d3/area-basic.png)
 
-### Spline
+![Area Chart - Spline](http://www.frankclosset.be/d3/area-spline.png)
 
-![Area Chart - Basic](http://www.frankclosset.be/d3/area-spline.png)
+![Area Chart - Step Before](http://www.frankclosset.be/d3/area-stepbefore.png)
 
-### Step Before
+### Stacked area charts
 
-![Area Chart - Basic](http://www.frankclosset.be/d3/area-stepbefore.png)
+You can also stack your series atop one another instead. In this case, the values at the x-axis are summed. 
+
+![Area Chart - Stacked](http://www.frankclosset.be/d3/area-stacked.png)
+
+Stacked area charts also support 100% stacking. In this case, each value is re-scaled in order to add up to 100%. 
+
+![Area Chart - 100% Stacked](http://www.frankclosset.be/d3/area-100stacked.png)
+
+### Dual-X area charts
