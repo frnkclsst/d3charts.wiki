@@ -6,4 +6,8 @@ A column chart displays data as vertical bars.
 
 ### Stacked column chart
 
-### Dual-X axes
+![Column Chart - Stacked](http://www.frankclosset.be/d3/column-stacked.png)
+
+### Dual-X column charts
+
+![Column Chart - Dual Axes](http://www.frankclosset.be/d3/column-dual-axes.png)
