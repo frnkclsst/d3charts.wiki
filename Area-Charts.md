@@ -24,4 +24,4 @@ Stacked area charts also support 100% stacking. In this case, each value is re-s
 
 ### Settings
 
-See [https://github.com/frnkclsst/d3charts/wiki/line-charts#settings](Line chart settings)
+See [Line chart settings](https://github.com/frnkclsst/d3charts/wiki/line-charts#settings)
