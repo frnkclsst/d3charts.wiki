@@ -19,3 +19,5 @@ Stacked area charts also support 100% stacking. In this case, each value is re-s
 ![Area Chart - 100% Stacked](http://www.frankclosset.be/d3/area-100stacked.png)
 
 ### Dual-X area charts
+
+![Area Chart - Dual Axes](http://www.frankclosset.be/d3/area-dual-axes.png)
