@@ -45,3 +45,5 @@ If the ```marker``` property is specified, it sets the symbol that is used on li
 * ```"square"``` - an axis-aligned square.
 * ```"triangle-down"``` - a downward-pointing equilateral triangle.
 * ```"triangle-up"``` - an upward-pointing equilateral triangle.
+
+If you want, you can also override this behavior by specifying a marker type on the serie itself. See [series.items.marker](https://github.com/frnkclsst/d3charts/wiki/Series#series.items.marker)
