@@ -1,6 +1,12 @@
+A donut chart is a pie chart with a hole in the center. 
+
+### Basic
+
 ![Donut Chart - Basic](http://www.frankclosset.be/d3/donut-basic.png)
 
-A donut chart is a pie chart with a hole in the center. 
+### Multiple series
+
+![Donut Chart - Multiple Series](http://www.frankclosset.be/d3/donut-multiple-series.png)
 
 ### Settings
 
