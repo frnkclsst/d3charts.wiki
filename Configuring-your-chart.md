@@ -1,3 +1,7 @@
+### Specifying your chart size
+
+You can specify the chart size in two places: in the HTML of the container <div> element, or in the chart options. If you specify the size in both locations, the chart will generally defer to the size specified in the HTML.
+
 ### Chart areas
 
 ![Chart Areas](http://www.frankclosset.be/d3/chart-areas.png)
