@@ -1,4 +1,4 @@
-A donut chart is a pie chart with a hole in the center. 
+A donut chart is a [pie chart](https://github.com/frnkclsst/d3charts/wiki/pie-charts) with a hole in the center. 
 
 ### Basic
 
