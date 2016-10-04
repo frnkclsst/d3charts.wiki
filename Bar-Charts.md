@@ -6,12 +6,15 @@ A bar chart displays data as horizontal bars. It behaves the same way as column 
 
 ### Stacked bar charts
 
+A stacked bar chart is a bar chart that places related values atop one another. If there are any negative values, they are stacked in reverse order below the chart's axis baseline. 
+
 ![Bar Chart - Stacked](http://www.frankclosset.be/d3/bar-stacked.png)
 
 ![Bar Chart - Basic](http://www.frankclosset.be/d3/bar-negative-stack.png)
 
 ### Dual-X charts
 
+![Bar Chart - Dual Axes](http://www.frankclosset.be/d3/bar-dual-axes.png)
 
 
 
