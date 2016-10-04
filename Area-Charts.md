@@ -21,3 +21,7 @@ Stacked area charts also support 100% stacking. In this case, each value is re-s
 ### Dual-X area charts
 
 ![Area Chart - Dual Axes](http://www.frankclosset.be/d3/area-dual-axes.png)
+
+### Settings
+
+See [https://github.com/frnkclsst/d3charts/wiki/line-charts#settings](Line chart settings)
