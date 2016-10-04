@@ -12,7 +12,7 @@ A stacked bar chart is a bar chart that places related values atop one another. 
 
 ![Bar Chart - Basic](http://www.frankclosset.be/d3/bar-negative-stack.png)
 
-### Dual-X charts
+### Dual-X bar charts
 
 ![Bar Chart - Dual Axes](http://www.frankclosset.be/d3/bar-dual-axes.png)
 
