@@ -23,7 +23,7 @@ Size specified in your css
 Size specified in your settings
 ```json
 "canvas": {
-    "height": 300
+    "height": 300,
     "width": 600,
     "padding": 20
 }
