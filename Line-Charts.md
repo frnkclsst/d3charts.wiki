@@ -1,4 +1,14 @@
+### Basic
+
 ![Line Chart - Basic](http://www.frankclosset.be/d3/line-basic.png)
+
+### Stacked line charts
+
+```TODO```
+
+### Dual-X line charts
+
+```TODO```
 
 ### Settings
 
