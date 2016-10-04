@@ -22,7 +22,7 @@ var settings = {
 			 "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 	},
 	"series": {
-		"data": [{
+		"items": [{
 				"name": "Tokyo",
 				"data": [7, 6.9, 9.5, 14.5, 18, 21.5, 25.2, 26.5, 23.3, 18.3, 13.9, 9.6]
 			}, {
