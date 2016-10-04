@@ -2,7 +2,7 @@
 - [Install](https://github.com/frnkclsst/d3charts/wiki/Install)
 - [Your First Chart](https://github.com/frnkclsst/d3charts/wiki/Your-First-Chart)
 
-### [Configuring your chart](https://github.com/frnkclsst/d3charts/wiki/Configuring-your-chart)
+### [Customzing your chart](https://github.com/frnkclsst/d3charts/wiki/Configuring-your-chart)
 - [Axes](https://github.com/frnkclsst/d3charts/wiki/Axes)
 - [Canvas](https://github.com/frnkclsst/d3charts/wiki/Canvas)
 - [Categories](https://github.com/frnkclsst/d3charts/wiki/Categories)
