@@ -6,7 +6,7 @@ A donut chart is a pie chart with a hole in the center.
 
 ```json
 "piechart": {
-   "innerRadius": 0.7
+   "innerRadius": 0.6
 }
 ```
 
