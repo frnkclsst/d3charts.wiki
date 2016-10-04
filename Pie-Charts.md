@@ -16,4 +16,4 @@
 
 <a name="piechart.innerRadius" href="#piechart.innerRadius">#</a> piechart.<b>innerRadius</b>
 
-if the ```innerRadius``` property is set to ```1```, you will get a pie chart. Any value lower than ```1``` will provide a donut chart.
+if the ```innerRadius``` property is set to ```1```, you will get a [pie chart](https://github.com/frnkclsst/d3charts/wiki/pie-charts). Any value lower than ```1``` will provide a donut chart.
