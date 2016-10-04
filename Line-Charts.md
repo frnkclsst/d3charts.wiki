@@ -14,7 +14,7 @@
 ```
 <a name="linechart.fillArea" href="#linechart.fillArea">#</a> linechart.<b>fillArea</b>
 
-Boolean that specifies whether the area underneath the chart needs to be fiiled or not. By default, the area will not be filled.
+Boolean that specifies whether the area underneath the chart needs to be filled or not. By default, the area will not be filled. If the ```fillArea``` property is set to ```true```, you will get an [Area chart](https://github.com/frnkclsst/d3charts/wiki/area-charts).
 
 <a name="linechart.interpolation" href="#linechart.interpolation">#</a> linechart.<b>interpolation</b>
 
