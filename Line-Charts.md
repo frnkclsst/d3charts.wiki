@@ -17,7 +17,8 @@ Boolean that specifies whether the area underneath the chart needs to be fiiled 
 
 <a name="linechart.interpolation" href="#linechart.interpolation">#</a> linechart.<b>interpolation</b>
 
-* ```"linear"``` - piecewise linear segments, as in a polyline.
+The ```interpolation``` property defines how the lines will be rendered. The following options are available 
+* ```"linear"``` - piece-wise linear segments, as in a polyline.
 * ```"linear-closed"``` - close the linear segments to form a polygon.
 * ```"step-before"``` - alternate between vertical and horizontal segments, as in a step function.
 * ```"step-after"``` - alternate between horizontal and vertical segments, as in a step function.
