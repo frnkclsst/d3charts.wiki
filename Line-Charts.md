@@ -6,9 +6,9 @@
 
 ![Line Chart - Stacked](http://www.frankclosset.be/d3/line-stacked.png)
 
-### Dual-X line charts
-
 ![Line Chart - 100% Stacked](http://www.frankclosset.be/d3/line-stacked-percent.png)
+
+### Dual-X line charts
 
 ### Settings
 
