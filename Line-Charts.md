@@ -4,7 +4,7 @@
 
 ### Stacked line charts
 
-![Line Chart - Stacked](http://www.frankclosset.be/d3/line-stacked.png)
+![Line Chart - Stacked](http://www.frankclosset.be/d3/line-stacked2.png)
 
 ![Line Chart - 100% Stacked](http://www.frankclosset.be/d3/line-stacked-percent3.png)
 
