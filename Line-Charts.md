@@ -10,6 +10,8 @@
 
 ### Dual-X line charts
 
+![Line Chart - Dual Axes](http://www.frankclosset.be/d3/line-dual-axes.png)
+
 ### Settings
 
 ```
