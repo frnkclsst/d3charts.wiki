@@ -1,4 +1,4 @@
-An area chart is similar to a [Line charts](https://github.com/frnkclsst/d3charts/wiki/line-charts), but it fills the area underneath the line.
+An area chart is similar to a [line charts](https://github.com/frnkclsst/d3charts/wiki/line-charts), but it fills the area underneath the line.
 
 ### Basic
 
