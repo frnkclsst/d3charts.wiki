@@ -16,7 +16,10 @@
 
 ```
 "linechart": {
-   "fillArea": false,
+   "area": {
+      "enabled": false,
+      "opacity": 0.2
+   }
    "interpolation": "linear",
    "markers": {
       "enabled": true,
