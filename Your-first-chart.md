@@ -11,7 +11,7 @@ Add an element to which your chart will be bound
 <div id="chart" />
 ```
 
-Define the settings of your chart
+Load the data of your chart
 
 ```js
 <script>
