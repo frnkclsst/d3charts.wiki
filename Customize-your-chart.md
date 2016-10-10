@@ -1,3 +1,5 @@
+Specify custom options for your chart by defining a JavaScript object. 
+
 ```javascript
 </script>
    var data = {
