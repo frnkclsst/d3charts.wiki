@@ -3,8 +3,7 @@ The ```canvas``` is the area onto which your chart will be drawn. It can contain
 ```
 "canvas": {
    "height": 300,
-   "width": 600,
-   "padding": 50
+   "width": 600
 }
 ```
 
