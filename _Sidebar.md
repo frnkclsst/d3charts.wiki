@@ -5,7 +5,7 @@
 - [Customize your chart](https://github.com/frnkclsst/d3charts/wiki/Customize-your-chart)
 - [Specify your chart size](https://github.com/frnkclsst/d3charts/wiki/Specify-your-chart-size)
 
-### [Supported Chart Types](https://github.com/frnkclsst/d3charts/wiki/Supported-Chart-Types)
+### Supported Chart Types
 - [Area charts](https://github.com/frnkclsst/d3charts/wiki/area-charts)
 - [Bar charts](https://github.com/frnkclsst/d3charts/wiki/bar-charts)
 - [Column charts](https://github.com/frnkclsst/d3charts/wiki/column-charts)
