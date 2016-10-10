@@ -1,5 +1,7 @@
-```json
-{
+All charts require data. This can be done by creating a javascript variable and loading the following into it.
+
+```javascript
+var data = {
    "categories": {
       "format": "%s",
       "data": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", 
