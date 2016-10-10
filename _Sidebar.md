@@ -3,7 +3,7 @@
 - [Your First Chart](https://github.com/frnkclsst/d3charts/wiki/Your-First-Chart)
 - [Load your data](https://github.com/frnkclsst/d3charts/wiki/Loading-your-data)
 - [Customize your chart](https://github.com/frnkclsst/d3charts/wiki/Customize-your-chart)
-- [Specify you chart size](https://github.com/frnkclsst/d3charts/wiki/Specify-your-chart-size)
+- [Specify your chart size](https://github.com/frnkclsst/d3charts/wiki/Specify-your-chart-size)
 
 ### [Supported Chart Types](https://github.com/frnkclsst/d3charts/wiki/Supported-Chart-Types)
 - [Area charts](https://github.com/frnkclsst/d3charts/wiki/area-charts)
