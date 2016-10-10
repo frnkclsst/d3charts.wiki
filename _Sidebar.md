@@ -16,6 +16,7 @@
 - [Categories](https://github.com/frnkclsst/d3charts/wiki/Categories)
 - [Categories](https://github.com/frnkclsst/d3charts/wiki/Categories)
 - [Plot area](https://github.com/frnkclsst/d3charts/wiki/Plot-area)
+- [Series](https://github.com/frnkclsst/d3charts/wiki/Series)
 - [Title](https://github.com/frnkclsst/d3charts/wiki/Title)
 - [Tooltip](https://github.com/frnkclsst/d3charts/wiki/Tooltip)
 
