@@ -17,12 +17,12 @@
 ```
 "linechart": {
    "area": {
-      "enabled": false,
+      "visible": false,
       "opacity": 0.2
    }
    "interpolation": "linear",
    "markers": {
-      "enabled": true,
+      "visible": true,
       "size": 6,
       "type": "mixed"
 }
