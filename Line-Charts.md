@@ -27,11 +27,11 @@
       "type": "mixed"
 }
 ```
-<a name="linechart.area.visible" href="#linechart.visible">#</a> linechart.<b>visible</b>
+<a name="linechart.area.visible" href="#linechart.area.visible">#</a> linechart.<b>area.visible</b>
 
 Boolean that specifies whether the area underneath the chart needs to be filled or not. By default, the area will not be filled. If the ```visible``` property is set to ```true```, you will get an [area chart](https://github.com/frnkclsst/d3charts/wiki/area-charts).
 
-<a name="linechart.area.opacity" href="#linechart.opacity">#</a> linechart.<b>opacity</b>
+<a name="linechart.area.opacity" href="#linechart.area.opacity">#</a> linechart.<b>area.opacity</b>
 
 Sets the opacity of the the area. This is a value between ```0``` and ```1```.
 
