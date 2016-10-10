@@ -15,7 +15,12 @@ Specifies whether the chart will be animated of not. By default, your chart will
 
 <a name="series.labels.format" href="#series.labels.format">#</a> series.<b>labels.format<b>
 
-Specifies how the labels need to be formatted. This can be overridden when [loading your data](https://github.com/frnkclsst/d3charts/wiki/Loading-your-data#series.items.format).
+Formats the value that is displayed. Allowed values are:
+* strings: ```"%s"```
+* numbers: see [d3.format](https://github.com/d3/d3-3.x-api-reference/blob/master/Formatting.md#d3_format)
+* time: see [d3.time.format](https://github.com/d3/d3-3.x-api-reference/blob/master/Time-Formatting#format)
+
+This can be overridden when [loading your data](https://github.com/frnkclsst/d3charts/wiki/Loading-your-data#series.items.format).
 
 <a name="series.labels.rotate" href="#series.labels.rotate">#</a> series.<b>labels.rotate<b>
 
