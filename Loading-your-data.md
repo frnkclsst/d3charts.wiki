@@ -62,6 +62,6 @@ If the ```marker``` property is specified, it sets the symbol that is used on li
 
 Unique name of the series.
 
-<a name="series.items.suffix" href="#series.items.suffix">#</a> series.<b>items.suffix</b>
+<a name="series.items.suffix" href="#series.items.suffix">#</a> series.<b>items.suffix</b> (optional)
 
 Suffix that will be added to the data point when displayed in the tooltip.
