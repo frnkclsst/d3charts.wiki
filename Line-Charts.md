@@ -33,7 +33,7 @@ Boolean that specifies whether the area underneath the chart needs to be filled 
 
 <a name="linechart.area.opacity" href="#linechart.area.opacity">#</a> linechart.<b>area.opacity</b>
 
-Sets the opacity of the the area. This is a value between ```0``` and ```1```. The default is set to ```0.3```.
+The opacity of the colored area under an area chart series. This is a value between ```0```, which is is fully transparent, and ```1```, which is fully opaque. The default is set to ```0.3```.
 
 <a name="linechart.interpolation" href="#linechart.interpolation">#</a> linechart.<b>interpolation</b>
 
