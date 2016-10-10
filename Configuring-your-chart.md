@@ -2,13 +2,13 @@
 
 ```javascript
 </script>
-   var <b>options</b> = {
+   var **options** = {
       plotArea: {
          padding: 20
       }
    };
 
-   var chart = new frnk.UI.Charts.LineChart("#chart", data, <b>options</b>);
+   var chart = new frnk.UI.Charts.LineChart("#chart", data, **options**);
    chart.draw();
 </script>
 ```
