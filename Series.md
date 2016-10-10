@@ -17,7 +17,7 @@
       "suffix": " °C"
    }],
    "labels": { 
-      "enabled": true,
+      "visible": true,
       "rotate": true
    }
 }
@@ -55,7 +55,7 @@ Unique name of the series.
 
 Suffix that will be added to the data point when displayed in the tooltip.
 
-<a name="series.labels.enabled" href="#series.labels.enabled">#</a> series.<b>labels.enabled<b>
+<a name="series.labels.visible" href="#series.labels.visible">#</a> series.<b>labels.visible<b>
 
 Shows labels with the value on the chart. Currently only implemented for Column charts
 
