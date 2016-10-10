@@ -33,7 +33,7 @@ Array of data points that need to be be visualized
 <a name="series.items.format" href="#series.items.format">#</a> series.<b>items.format</b>
 
 Formats the value that is displayed. Allowed values are:
-* strings: ``"`%s"```
+* strings: ```"%s"```
 * numbers: see [d3.format](https://github.com/d3/d3-3.x-api-reference/blob/master/Formatting.md#d3_format)
 * time: see [d3.time.format](https://github.com/d3/d3-3.x-api-reference/blob/master/Time-Formatting#format)
 
