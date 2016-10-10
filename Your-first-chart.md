@@ -44,8 +44,8 @@ Draw your chart
 
 ```js
 </script>
-	var chart = new frnk.UI.Charts.LineChart(settings, "#chart");
-	chart.draw();
+   var chart = new frnk.UI.Charts.LineChart("#chart", settings);
+   chart.draw();
 </script>
 ```
 
