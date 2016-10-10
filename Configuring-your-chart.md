@@ -19,7 +19,7 @@ You can specify the chart size in two places: on the container ```<div>``` eleme
 
 ```javascript
 </script>
-    var chart = new frnk.UI.Charts.LineChart(settings, "#chart");
+    var chart = new frnk.UI.Charts.LineChart("#chart", data);
     chart.draw();
 </script>
 ```
