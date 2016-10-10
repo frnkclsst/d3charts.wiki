@@ -21,6 +21,6 @@
 - [Title](https://github.com/frnkclsst/d3charts/wiki/Title)
 - [Tooltip](https://github.com/frnkclsst/d3charts/wiki/Tooltip)
 
-### [Styling your chart](https://github.com/frnkclsst/d3charts/wiki/Styling-your-chart)
+### Styling your chart
 
 ### [Roadmap](https://github.com/frnkclsst/d3charts/wiki/Roadmap)
