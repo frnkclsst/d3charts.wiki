@@ -15,7 +15,7 @@ Size specified in your css
 }
 ```
 
-Size specified in your settings
+Size specified in your chart options
 ```js
 var options = {
    canvas: {
