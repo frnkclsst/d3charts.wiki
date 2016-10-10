@@ -13,7 +13,7 @@
 - [Line charts](https://github.com/frnkclsst/d3charts/wiki/line-charts)
 - [Pie charts](https://github.com/frnkclsst/d3charts/wiki/pie-charts)
 
-### [Customize your chart](https://github.com/frnkclsst/d3charts/wiki/Configuring-your-chart)
+### [Chart Options](https://github.com/frnkclsst/d3charts/wiki/Chart-options)
 - [Axes](https://github.com/frnkclsst/d3charts/wiki/Axes)
 - [Canvas](https://github.com/frnkclsst/d3charts/wiki/Canvas)
 - [Plot area](https://github.com/frnkclsst/d3charts/wiki/Plot-area)
