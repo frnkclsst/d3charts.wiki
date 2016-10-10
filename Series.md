@@ -1,11 +1,11 @@
 
 ```
-"series": {
-   "animate": false,
-   "labels": { 
-      "format": ".4f"
-      "rotate": true,
-      "visible": true
+series: {
+   animate: false,
+   labels: { 
+      format: ".4f"
+      rotate: true,
+      visible: true
    }
 }
 ```
