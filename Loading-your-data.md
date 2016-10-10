@@ -1,3 +1,26 @@
+```json
+{
+    "categories": {
+        "format": "%s",
+        "data": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+    },
+    "series": {
+        "items": [{
+                "data": [49.94, 71.53, 106.40, 129.21, 144.05, 176.07, 135.68, 148.58, 216.49, 194.11, 95.64, 54.43],
+                "format": ".2f",
+                "name": "Rainfall",
+                "suffix": " mm"
+            },
+            {
+                "data": [7.0, 6.9, 9.5, 14.5, 18.2, 21.5, 25.2, 26.5, 23.3, 18.3, 13.9, 9.6],
+                "format": ".1f",
+                "name": "Temperature",
+                "suffix": " °C"
+            }]
+    }
+}
+```
+
 <a name="series.items.data" href="#series.data.data">#</a> series.<b>data.data</b>
 
 Array of data points that need to be be visualized
