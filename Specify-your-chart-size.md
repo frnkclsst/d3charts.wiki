@@ -28,6 +28,3 @@ var chart = new frnk.UI.Charts.LineChart("#chart", data, options);
 chart.draw();
 ```
 
-Your chart also has certain areas that an be controlled in the settings of your chart. 
-
-![Chart Areas](http://www.frankclosset.be/d3/chart-areas.png)
