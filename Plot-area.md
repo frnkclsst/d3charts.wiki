@@ -1,10 +1,10 @@
 The ```plotArea``` is the area onto which your actual chart will be drawn.
 
 ```
-"plotArea": {
-   "innerPadding": 0.5,
-   "outerPadding": 0,
-   "padding": 50
+plotArea: {
+   innerPadding: 0.5,
+   outerPadding: 0,
+   padding: 50
 }
 ```
 
