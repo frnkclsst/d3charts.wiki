@@ -1,4 +1,4 @@
-Even though not needed, you can specify custom options for your chart by defining a JavaScript object. All custom options can be found under the "Chart Options" section. If you don't provide options, a default theme will be used.
+Even though not needed, you can specify custom options for your chart by defining a JavaScript object and passing custom options found under the "Chart Options" section to it. If you don't provide options, a default theme will be used.
 
 ```javascript
 </script>
