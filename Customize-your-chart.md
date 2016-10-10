@@ -1,4 +1,4 @@
-Specify custom options for your chart by defining a JavaScript object. 
+Every chart has a number of options. You can specify custom options for your chart by defining a JavaScript object. All custom options can be found under the "Chart Options" section. 
 
 ```javascript
 </script>
@@ -9,8 +9,9 @@ Specify custom options for your chart by defining a JavaScript object.
       plotArea: {
          padding: 20
       }
-   };
+   }; 
 
+   // the option parameter is optional
    var chart = new frnk.UI.Charts.LineChart("#chart", data, options);
    chart.draw();
 </script>
