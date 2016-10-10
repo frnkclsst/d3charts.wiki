@@ -11,7 +11,6 @@ Even though not needed, you can specify custom options for your chart by definin
       }
    }; 
 
-   // the option parameter is optional
    var chart = new frnk.UI.Charts.LineChart("#chart", data, options);
    chart.draw();
 </script>
