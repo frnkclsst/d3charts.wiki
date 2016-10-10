@@ -1,6 +1,7 @@
 ### Getting Started 
 - [Install](https://github.com/frnkclsst/d3charts/wiki/Install)
 - [Your First Chart](https://github.com/frnkclsst/d3charts/wiki/Your-First-Chart)
+- [Loading your data](https://github.com/frnkclsst/d3charts/wiki/Loading-your-data)
 
 ### [Supported Chart Types](https://github.com/frnkclsst/d3charts/wiki/Supported-Chart-Types)
 - [Area charts](https://github.com/frnkclsst/d3charts/wiki/area-charts)
