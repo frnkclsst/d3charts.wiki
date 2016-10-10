@@ -57,7 +57,7 @@ Suffix that will be added to the data point when displayed in the tooltip.
 
 <a name="series.labels.visible" href="#series.labels.visible">#</a> series.<b>labels.visible<b>
 
-Shows labels with the value on the chart. Currently only implemented for Column charts
+Shows labels with the value on the chart.
 
 <a name="series.labels.rotate" href="#series.labels.rotate">#</a> series.<b>labels.rotate<b>
 
