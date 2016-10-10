@@ -23,7 +23,9 @@
 }
 ```
 
-<a name="series.items.data" href="#series.data.data">#</a> series.<b>data.data</b>
+<a name="categories.items.data" href="#categories.items.data">#</a> categories.<b>items.data</b>
+
+<a name="categories.items.format" href="#categories.items.format">#</a> categories.<b>items.format</b>
 
 Array of data points that need to be be visualized
 
