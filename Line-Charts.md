@@ -27,9 +27,13 @@
       "type": "mixed"
 }
 ```
-<a name="linechart.fillArea" href="#linechart.fillArea">#</a> linechart.<b>fillArea</b>
+<a name="linechart.area.visible" href="#linechart.visible">#</a> linechart.<b>visible</b>
 
-Boolean that specifies whether the area underneath the chart needs to be filled or not. By default, the area will not be filled. If the ```fillArea``` property is set to ```true```, you will get an [area chart](https://github.com/frnkclsst/d3charts/wiki/area-charts).
+Boolean that specifies whether the area underneath the chart needs to be filled or not. By default, the area will not be filled. If the ```visible``` property is set to ```true```, you will get an [area chart](https://github.com/frnkclsst/d3charts/wiki/area-charts).
+
+<a name="linechart.area.opacity" href="#linechart.opacity">#</a> linechart.<b>opacity</b>
+
+Sets the opacity of the the area. This is a value between ```0``` and ```1```.
 
 <a name="linechart.interpolation" href="#linechart.interpolation">#</a> linechart.<b>interpolation</b>
 
@@ -47,9 +51,9 @@ The ```interpolation``` property defines how lines in your chart will be rendere
 * ```"cardinal-closed"``` - a closed Cardinal spline, as in a loop.
 * ```"monotone"``` - cubic interpolation that preserves monotonicity in y.
 
-<a name="linechart.markers.enabled" href="#linechart.markers.enabled">#</a> linechart.<b>markers.enabled</b>
+<a name="linechart.markers.visible" href="#linechart.markers.visible">#</a> linechart.<b>markers.visible</b>
 
-If the ```enabled``` property is set to ```true```, a marker will be shown for each data point on the line. 
+If the ```visible``` property is set to ```true```, a marker will be shown for each data point on the line. 
 
 <a name="linechart.markers.size" href="#linechart.markers.size">#</a> linechart.<b>markers.size</b>
 
