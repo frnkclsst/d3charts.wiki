@@ -14,7 +14,8 @@
 - [Axes](https://github.com/frnkclsst/d3charts/wiki/Axes)
 - [Canvas](https://github.com/frnkclsst/d3charts/wiki/Canvas)
 - [Categories](https://github.com/frnkclsst/d3charts/wiki/Categories)
-- [Series](https://github.com/frnkclsst/d3charts/wiki/Series)
+- [Categories](https://github.com/frnkclsst/d3charts/wiki/Categories)
+- [Plot area](https://github.com/frnkclsst/d3charts/wiki/Plot-area)
 - [Title](https://github.com/frnkclsst/d3charts/wiki/Title)
 - [Tooltip](https://github.com/frnkclsst/d3charts/wiki/Tooltip)
 
