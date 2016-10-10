@@ -3,8 +3,9 @@
 "series": {
    "animate": false,
    "labels": { 
-      "visible": true,
-      "rotate": true
+      "format": ".4f"
+      "rotate": true,
+      "visible": true
    }
 }
 ```
