@@ -22,11 +22,12 @@ Size specified in your css
 ```
 
 Size specified in your settings
-```json
-"canvas": {
-    "height": 300,
-    "width": 600,
-    "padding": 20
+```js
+var options = {
+   "canvas": {
+      "height": 300,
+      "width": 600
+   }
 }
 ```
 
