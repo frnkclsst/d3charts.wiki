@@ -1,3 +1,18 @@
+### Providing options
+
+```javascript
+</script>
+   var <b>options</b> = {
+      plotArea: {
+         padding: 20
+      }
+   };
+
+   var chart = new frnk.UI.Charts.LineChart("#chart", data, <b>options</b>);
+   chart.draw();
+</script>
+```
+
 ### Specifying your chart size
 
 You can specify the chart size in two places: on the container ```<div>``` element, or in the settings of your chart. If you specify the size in both locations, the chart will generally defer to the size specified in the HTML / CSS.
