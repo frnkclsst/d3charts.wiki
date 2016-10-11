@@ -60,7 +60,7 @@ If the ```marker``` property is specified, it sets the symbol that is used on li
 
 <a name="series.items.name" href="#series.items.name">#</a> series.<b>items.name</b> (optional)
 
-Unique name of the series.
+Unique name of the series. This is needed only if you want to use a different scale per serie. See 
 
 <a name="series.items.suffix" href="#series.items.suffix">#</a> series.<b>items.suffix</b> (optional)
 
