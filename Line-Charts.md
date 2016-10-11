@@ -24,7 +24,7 @@
    "markers": {
       "visible": true,
       "size": 6,
-      "type": "mixed"
+      "type": "circle"
 }
 ```
 <a name="linechart.area.visible" href="#linechart.area.visible">#</a> linechart.<b>area.visible</b>
@@ -61,11 +61,10 @@ The size of the marker in pixels.
 
 <a name="linechart.markers.type" href="#linechart.markers.type">#</a> linechart.<b>markers.type</b>
 
-If the ```marker``` property is specified, it sets the symbol that is used on line charts. The default symbol is ```mixed```. The following marker types are supported:
+If the ```marker.type``` property is specified, it sets the symbol that is used on line charts. If not provided every serie will have a different symbol. The following marker types are supported:
 * ```"circle"``` - a circle.
 * ```"cross"``` - a Greek cross or plus sign.
 * ```"diamond"``` - a rhombus.
-* ```"mixed"``` - the application will decided which marker to use - this is the default if no marker type is specified
 * ```"square"``` - an axis-aligned square.
 * ```"triangle-down"``` - a downward-pointing equilateral triangle.
 * ```"triangle-up"``` - an upward-pointing equilateral triangle.
