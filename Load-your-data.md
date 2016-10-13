@@ -58,7 +58,7 @@ If the ```marker``` property is specified, it sets the symbol that is used on li
 * triangle-down - a downward-pointing equilateral triangle.
 * triangle-up - an upward-pointing equilateral triangle.
 
-<a name="series.items.axis" href="#series.items.name">#</a> series.<b>items.name</b> (optional)
+<a name="series.items.axis" href="#series.items.axis">#</a> series.<b>items.axis</b> (optional)
 
 Refers to the name of the axis that needs to be used and is only needed if you want to use a different scale per serie. See [axis.name](https://github.com/frnkclsst/d3charts/wiki/Axes#%5BxAxis%20%7C%20yAxis%5D.name).
 
