@@ -13,13 +13,13 @@ var data = {
                    135.68, 148.58, 216.49, 194.11, 95.64, 54.43],
           format: ".2f",
           marker: "square",
-          name: "Rainfall",
+          axis: "Rainfall",
           suffix: " mm"
        },
        {
           data: [7.0, 6.9, 9.5, 14.5, 18.2, 21.5, 25.2, 26.5, 23.3, 18.3, 13.9, 9.6],
           format: ".1f",
-          name: "Temperature",
+          axis: "Temperature",
           suffix: " °C"
        }]
    }
@@ -58,9 +58,9 @@ If the ```marker``` property is specified, it sets the symbol that is used on li
 * triangle-down - a downward-pointing equilateral triangle.
 * triangle-up - an upward-pointing equilateral triangle.
 
-<a name="series.items.name" href="#series.items.name">#</a> series.<b>items.name</b> (optional)
+<a name="series.items.axis" href="#series.items.name">#</a> series.<b>items.name</b> (optional)
 
-Unique name of the series. This is needed only if you want to use a different scale per serie. See [axis.name](https://github.com/frnkclsst/d3charts/wiki/Axes#%5BxAxis%20%7C%20yAxis%5D.name).
+Refers to the name of the axis that needs to be used and is only needed if you want to use a different scale per serie. See [axis.name](https://github.com/frnkclsst/d3charts/wiki/Axes#%5BxAxis%20%7C%20yAxis%5D.name).
 
 <a name="series.items.suffix" href="#series.items.suffix">#</a> series.<b>items.suffix</b> (optional)
 
