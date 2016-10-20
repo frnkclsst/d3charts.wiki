@@ -5,6 +5,7 @@ title: {
    align: "center",
    height: 50,
    margin: 15,
+   position: "top",
    subtitle: "Source: wikipedia.org",
    text: "Population Growth per Region"
 }
