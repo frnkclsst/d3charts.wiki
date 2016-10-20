@@ -22,6 +22,11 @@ Specifies the height of the title area in pixels.
 
 Additional margin that will be added in front of the title when the ```align``` equals ```left```, or to the right when the ```align``` property equals ```right```. 
 
+<a name="title.position" href="#title.position">#</a> title.<b>position</b>
+
+- ```"top"```: title displayed at the top of the chart
+- ```"bottom"```: title displayed at the bottom of the chart
+
 <a name="title.subtitle" href="#title.subtitle">#</a> title.<b>subtitle</b>
 
 Subtitle which will be shown beneath the main title.
