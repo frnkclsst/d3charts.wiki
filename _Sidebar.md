@@ -19,6 +19,7 @@
 ### Chart Options
 - [Axes](https://github.com/frnkclsst/d3charts/wiki/Axes)
 - [Canvas](https://github.com/frnkclsst/d3charts/wiki/Canvas)
+- [Legend](https://github.com/frnkclsst/d3charts/wiki/Legend)
 - [Plot area](https://github.com/frnkclsst/d3charts/wiki/Plot-area)
 - [Series](https://github.com/frnkclsst/d3charts/wiki/Series)
 - [Title](https://github.com/frnkclsst/d3charts/wiki/Title)
