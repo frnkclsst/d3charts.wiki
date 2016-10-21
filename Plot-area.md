@@ -30,6 +30,8 @@ The opacity of the colored area under an area chart series. This is a value betw
 
 <a name="plotArea.innerPadding" href="#plotArea.innerPadding">#</a> plotArea.<b>innerPadding</b>
 
+TODO
+
 <a name="plotArea.line.interpolation" href="#plotArea.line.interpolation">#</a> plotArea.<b>line.interpolation</b>
 
 The ```interpolation``` property defines how lines in your chart will be rendered. The following options are available 
