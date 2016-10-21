@@ -14,28 +14,30 @@
 
 ### Settings
 
-```
-"linechart": {
-   "area": {
-      "visible": false,
-      "opacity": 0.2
-   }
-   "interpolation": "linear",
-   "markers": {
-      "visible": true,
-      "size": 6,
-      "type": "circle"
+```javascript
+plotArea: {
+   area: {
+      visible: false,
+      opacity: 0.2
+   },
+   line: {
+      interpolation: "linear",
+   },
+   markers: {
+      visible: true,
+      size: 6,
+      type: "circle"
 }
 ```
-<a name="linechart.area.visible" href="#linechart.area.visible">#</a> linechart.<b>area.visible</b>
+<a name="plotArea.area.visible" href="#plotArea.area.visible">#</a> plotArea.<b>area.visible</b>
 
 Boolean that specifies whether the area underneath the chart needs to be filled or not. By default, the area will not be filled. If the ```visible``` property is set to ```true```, you will get an [area chart](https://github.com/frnkclsst/d3charts/wiki/area-charts).
 
-<a name="linechart.area.opacity" href="#linechart.area.opacity">#</a> linechart.<b>area.opacity</b>
+<a name="plotArea.area.opacity" href="#plotArea.area.opacity">#</a> plotArea.<b>area.opacity</b>
 
 The opacity of the colored area under an area chart series. This is a value between ```0```, which is is fully transparent, and ```1```, which is fully opaque. The default is set to ```0.3```.
 
-<a name="linechart.interpolation" href="#linechart.interpolation">#</a> linechart.<b>interpolation</b>
+<a name="plotArea.line.interpolation" href="#plotArea.line.interpolation">#</a> plotArea.<b>line.interpolation</b>
 
 The ```interpolation``` property defines how lines in your chart will be rendered. The following options are available 
 * ```"linear"``` - piece-wise linear segments, as in a polyline.
@@ -51,15 +53,15 @@ The ```interpolation``` property defines how lines in your chart will be rendere
 * ```"cardinal-closed"``` - a closed Cardinal spline, as in a loop.
 * ```"monotone"``` - cubic interpolation that preserves monotonicity in y.
 
-<a name="linechart.markers.visible" href="#linechart.markers.visible">#</a> linechart.<b>markers.visible</b>
+<a name="plotArea.markers.visible" href="#plotArea.markers.visible">#</a> plotArea.<b>markers.visible</b>
 
 If the ```visible``` property is set to ```true```, a marker will be shown for each data point on the line. 
 
-<a name="linechart.markers.size" href="#linechart.markers.size">#</a> linechart.<b>markers.size</b>
+<a name="plotArea.markers.size" href="#plotArea.markers.size">#</a> plotArea.<b>markers.size</b>
 
 The size of the marker in pixels.
 
-<a name="linechart.markers.type" href="#linechart.markers.type">#</a> linechart.<b>markers.type</b>
+<a name="plotArea.markers.type" href="#plotArea.markers.type">#</a> plotArea.<b>markers.type</b>
 
 If the ```marker.type``` property is specified, it sets the symbol that is used on line charts. If not provided every serie will have a different symbol. The following marker types are supported:
 * ```"circle"``` - a circle.
