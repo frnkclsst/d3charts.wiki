@@ -1,1 +1,1 @@
-[Scatter chart](http://www.frankclosset.be/d3/scatterchart.png)
+![Scatter Chart](http://www.frankclosset.be/d3/scatterchart.png)
