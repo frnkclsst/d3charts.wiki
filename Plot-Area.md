@@ -6,7 +6,7 @@ plotArea: {
       visible: true,
       opacity: 0.3
    },
-   colors: ["red", "green", "blue"]
+   colors: ["red", "green", "blue"],
    innerPadding: 0.1,
    line: {
       interpolation: "linear"
