@@ -35,6 +35,7 @@ Specifies the duration of the animation. If set to ```0```, your chart wil not b
 
 <a name="plotArea.animation.ease" href="#plotArea.animation.ease">#</a> plotArea.<b>animation.ease</b>
 
+Easing is a method of distorting time to control apparent motion in animation.
 - ```"linear"```
 - ```"quad"```
 - ```"cubic"```
