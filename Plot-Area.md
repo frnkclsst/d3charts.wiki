@@ -2,12 +2,17 @@ The ```plotArea``` is the area onto which your actual chart will be drawn.
 
 ```javascript
 plotArea: {
+   animate: true,
    area: {
       visible: true,
       opacity: 0.3
    },
+   bands: {
+      innerPadding: 0.1,
+      outerPadding: 0
+   },
    colors: ["red", "green", "blue"],
-   innerPadding: 0.1,
+   
    line: {
       interpolation: "linear"
    },
@@ -16,13 +21,15 @@ plotArea: {
       size: 6,
       type: "circle"
    },
-   outerPadding: 0,
    padding: 20,
    pie: {
       innerRadius: 1
    }
 }
 ```
+<a name="plotArea.animate" href="#plotArea.animate">#</a> plotArea.<b>animate</b>
+
+Specifies whether the chart will be animated of not. By default, your chart will be animated.
 
 <a name="plotArea.area.visible" href="#plotArea.area.visible">#</a> plotArea.<b>area.visible</b>
 
@@ -32,13 +39,17 @@ Boolean that specifies whether the area underneath the chart needs to be filled 
 
 The opacity of the colored area under an area chart series. This is a value between ```0```, which is is fully transparent, and ```1```, which is fully opaque. The default is set to ```0.3```.
 
+<a name="plotArea.bands.innerPadding" href="#plotArea.bands.innerPadding">#</a> plotArea.<b>bands.innerPadding</b>
+
+TODO
+
+<a name="plotArea.bands.outerPadding" href="#plotArea.bands.outerPadding">#</a> plotArea.<b>bands.outerPadding</b>
+
+TODO
+
 <a name="plotArea.colors" href="#plotArea.colors">#</a> plotArea.<b>colors</b>
 
 An array of colors that should be used. You can use either color names or there hexadecimal equivalent. If not provided a default color palette will be used.
-
-<a name="plotArea.innerPadding" href="#plotArea.innerPadding">#</a> plotArea.<b>innerPadding</b>
-
-TODO
 
 <a name="plotArea.line.interpolation" href="#plotArea.line.interpolation">#</a> plotArea.<b>line.interpolation</b>
 
@@ -75,10 +86,6 @@ If the ```marker.type``` property is specified, it sets the symbol that is used 
 * ```"triangle-up"``` - an upward-pointing equilateral triangle.
 
 If you want, you can also override this behavior by specifying a marker type on the serie itself. See [series.items.marker](https://github.com/frnkclsst/d3charts/wiki/Series#series.items.marker)
-
-<a name="plotArea.outerPadding" href="#plotArea.outerPadding">#</a> plotArea.<b>outerPadding</b>
-
-TODO
 
 <a name="plotArea.padding" href="#plotArea.padding">#</a> plotArea.<b>padding</b>
 
