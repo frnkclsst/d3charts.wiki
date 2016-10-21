@@ -17,6 +17,9 @@ plotArea: {
    },
    outerPadding: 0,
    padding: 20,
+   pie: {
+      innerRadius: 1
+   }
 }
 ```
 
@@ -77,3 +80,7 @@ TODO
 The ```padding``` property is used to generate space around your chart. At this moment in time, the value provided to the ```padding``` property will be applied for each side of the plot area (left, right, top, and bottom).
 
 If no value is provided, no padding will be applied.
+
+<a name="plotArea.pie.innerRadius" href="#plotArea.pie.innerRadius">#</a> plotArea.<b>pie.innerRadius</b>
+
+if the ```innerRadius``` property is set to ```1```, you will get a [pie chart](https://github.com/frnkclsst/d3charts/wiki/pie-charts). Any value lower than ```1``` will provide a [donut chart](https://github.com/frnkclsst/d3charts/wiki/donut-charts).
