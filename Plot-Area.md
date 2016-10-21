@@ -2,7 +2,10 @@ The ```plotArea``` is the area onto which your actual chart will be drawn.
 
 ```javascript
 plotArea: {
-   animate: true,
+   animate: {
+      duration: 2000, 
+      ease: "linear"
+   },
    area: {
       visible: true,
       opacity: 0.3
@@ -27,9 +30,21 @@ plotArea: {
    }
 }
 ```
-<a name="plotArea.animate" href="#plotArea.animate">#</a> plotArea.<b>animate</b>
+<a name="plotArea.animation.duration" href="#plotArea.animation.duration">#</a> plotArea.<b>animation.duration</b>
 
-Specifies whether the chart will be animated of not. By default, your chart will be animated.
+Specifies the duration of the animation. If set to ```0```, your chart wil not be animated. By default, your chart will be animated.
+
+<a name="plotArea.animation.ease" href="#plotArea.animation.ease">#</a> plotArea.<b>animation.ease</b>
+
+- ```"linear"```
+- ```"quad"```
+- ```"cubic"```
+- ```"sin"``` 
+- ```"exp"```
+- ```"circle"```
+- ```"elastic"```
+- ```"back"```
+- ```"bounce"```
 
 <a name="plotArea.area.visible" href="#plotArea.area.visible">#</a> plotArea.<b>area.visible</b>
 
