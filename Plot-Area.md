@@ -15,7 +15,6 @@ plotArea: {
       outerPadding: 0
    },
    colors: ["red", "green", "blue"],
-   
    line: {
       interpolation: "linear"
    },
