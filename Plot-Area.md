@@ -31,7 +31,7 @@ plotArea: {
 ```
 <a name="plotArea.animation.duration" href="#plotArea.animation.duration">#</a> plotArea.<b>animation.duration</b>
 
-Specifies the duration of the animation. If set to ```0```, your chart wil not be animated. By default, your chart will be animated.
+Specifies the duration of the animation. If set to ```0```, your chart wil not be animated. By default, the duration is set to ```2000```.
 
 <a name="plotArea.animation.ease" href="#plotArea.animation.ease">#</a> plotArea.<b>animation.ease</b>
 
