@@ -1,6 +1,6 @@
 The ```plotArea``` is the area onto which your actual chart will be drawn.
 
-```javascript
+```js
 plotArea: {
    animate: {
       duration: 2000, 
