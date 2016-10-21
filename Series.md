@@ -1,7 +1,6 @@
 
 ```
 series: {
-   animate: false,
    labels: { 
       format: ".4f"
       rotate: true,
@@ -9,9 +8,6 @@ series: {
    }
 }
 ```
-<a name="series.animate" href="#series.animate">#</a> series.<b>animate</b>
-
-Specifies whether the chart will be animated of not. By default, your chart will be animated.
 
 <a name="series.labels.format" href="#series.labels.format">#</a> series.<b>labels.format<b>
 
