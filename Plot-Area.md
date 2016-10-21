@@ -6,6 +6,7 @@ plotArea: {
       visible: true,
       opacity: 0.3
    },
+   colors: ["red", "green", "blue"]
    innerPadding: 0.1,
    line: {
       interpolation: "linear"
@@ -30,6 +31,10 @@ Boolean that specifies whether the area underneath the chart needs to be filled 
 <a name="plotArea.area.opacity" href="#plotArea.area.opacity">#</a> plotArea.<b>area.opacity</b>
 
 The opacity of the colored area under an area chart series. This is a value between ```0```, which is is fully transparent, and ```1```, which is fully opaque. The default is set to ```0.3```.
+
+<a name="plotArea.colors" href="#plotArea.colors">#</a> plotArea.<b>colors</b>
+
+An array of colors that should be used. You can use either color names or there hexadecimal equivalent. If not provided a default color palette will be used.
 
 <a name="plotArea.innerPadding" href="#plotArea.innerPadding">#</a> plotArea.<b>innerPadding</b>
 
