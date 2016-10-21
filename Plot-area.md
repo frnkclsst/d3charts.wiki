@@ -2,13 +2,11 @@ The ```plotArea``` is the area onto which your actual chart will be drawn.
 
 ```
 plotArea: {
-   innerPadding: 0.1,
-   outerPadding: 0,
-   padding: 20,
    area: {
       visible: true,
       opacity: 0.3
    },
+   innerPadding: 0.1,
    line: {
       interpolation: "linear"
    },
@@ -16,7 +14,9 @@ plotArea: {
       visible: true,
       size: 6,
       type: "circle"
-   }
+   },
+   outerPadding: 0,
+   padding: 20,
 }
 ```
 
