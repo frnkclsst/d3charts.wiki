@@ -34,7 +34,7 @@ Specifies the format of the values specified in the ```data``` property:
 
 An array of values that will be bound to the <b>categorized</b> axis.
 
-<a name="series.axis" href="#series.axis">#</a> series.<b>axis</b> (optional)
+<a name="series.axis" href="#series.axis">#</a> series.<b>axis</b>
 
 Refers to the name of the axis that needs to be used and is only needed if you want to use a different scale per serie. See [axis.name](https://github.com/frnkclsst/d3charts/wiki/Axes#%5BxAxis%20%7C%20yAxis%5D.name).
 
@@ -42,14 +42,14 @@ Refers to the name of the axis that needs to be used and is only needed if you w
 
 Array of data points that need to be be visualized
 
-<a name="series.format" href="#series.format">#</a> series.<b>format</b> (optional)
+<a name="series.format" href="#series.format">#</a> series.<b>format</b> 
 
 Formats the value that is displayed. Allowed values are:
 * strings: ```"%s"```
 * numbers: see [d3.format](https://github.com/d3/d3-3.x-api-reference/blob/master/Formatting.md#d3_format)
 * time: see [d3.time.format](https://github.com/d3/d3-3.x-api-reference/blob/master/Time-Formatting#format)
 
-<a name="series.marker" href="#series.marker">#</a> series.<b>marker</b> (optional)
+<a name="series.marker" href="#series.marker">#</a> series.<b>marker</b> 
 
 If the ```marker``` property is specified, it sets the symbol that is used on line charts. The default symbol is ```circle```. The following marker types are supported:
 * circle - a circle.
@@ -59,14 +59,14 @@ If the ```marker``` property is specified, it sets the symbol that is used on li
 * triangle-down - a downward-pointing equilateral triangle.
 * triangle-up - an upward-pointing equilateral triangle.
 
-<a name="series.max" href="#series.max">#</a> series.<b>max</b> (optional)
+<a name="series.max" href="#series.max">#</a> series.<b>max</b>
 
 TODO
 
-<a name="series.min" href="#series.min">#</a> series.<b>min</b> (optional)
+<a name="series.min" href="#series.min">#</a> series.<b>min</b>
 
 TODO
 
-<a name="series.suffix" href="#series.suffix">#</a> series.<b>suffix</b> (optional)
+<a name="series.suffix" href="#series.suffix">#</a> series.<b>suffix</b>
 
 Suffix that will be added to the data point when displayed in the tooltip.
