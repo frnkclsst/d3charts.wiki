@@ -1,6 +1,6 @@
 An area chart is similar to a [line chart](https://github.com/frnkclsst/d3charts/wiki/line-charts), but it fills the area underneath the line.
 
-### Basic
+### Basic Area Charts
 
 ![Area Chart - Basic](http://www.frankclosset.be/d3/area-basic.png)
 
