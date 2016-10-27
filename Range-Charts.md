@@ -1,0 +1,1 @@
+A range chart displays minimum and maximum values.
