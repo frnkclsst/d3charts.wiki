@@ -34,6 +34,10 @@ Specifies the format of the values specified in the ```data``` property:
 
 An array of values that will be bound to the <b>categorized</b> axis.
 
+<a name="series.axis" href="#series.axis">#</a> series.<b>axis</b> (optional)
+
+Refers to the name of the axis that needs to be used and is only needed if you want to use a different scale per serie. See [axis.name](https://github.com/frnkclsst/d3charts/wiki/Axes#%5BxAxis%20%7C%20yAxis%5D.name).
+
 <a name="series.data" href="#series.data">#</a> series.<b>data</b>
 
 Array of data points that need to be be visualized
@@ -55,9 +59,13 @@ If the ```marker``` property is specified, it sets the symbol that is used on li
 * triangle-down - a downward-pointing equilateral triangle.
 * triangle-up - an upward-pointing equilateral triangle.
 
-<a name="series.axis" href="#series.axis">#</a> series.<b>axis</b> (optional)
+<a name="series.max" href="#series.max">#</a> series.<b>max</b> (optional)
 
-Refers to the name of the axis that needs to be used and is only needed if you want to use a different scale per serie. See [axis.name](https://github.com/frnkclsst/d3charts/wiki/Axes#%5BxAxis%20%7C%20yAxis%5D.name).
+TODO
+
+<a name="series.min" href="#series.min">#</a> series.<b>min</b> (optional)
+
+TODO
 
 <a name="series.suffix" href="#series.suffix">#</a> series.<b>suffix</b> (optional)
 
