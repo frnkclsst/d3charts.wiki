@@ -20,6 +20,10 @@ Stacked area charts also support 100% stacking. In this case, each value is re-s
 
 ![Area Chart - Dual Axes](http://www.frankclosset.be/d3/area-dual-axes.png)
 
+### Range Area Charts
+
+![Area Range](http://www.frankclosset.be/d3/area-range.png)
+
 ### Settings
 
 See [Plot Area settings](https://github.com/frnkclsst/d3charts/wiki/Plot-area)
