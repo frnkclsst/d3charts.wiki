@@ -2,6 +2,8 @@ A combo chart lets you render each series differently. Currently supported are l
 
 ![Combo Chart](http://www.frankclosset.be/d3/combo-dual-axes2.png)
 
+When providing your data, the ```type``` property will specify whether the series needs to be drawn as a ```line``` or a ```column```.
+
 ```javascript
 var data = {
    categories: {
