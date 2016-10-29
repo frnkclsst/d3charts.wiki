@@ -10,9 +10,11 @@ A stacked bar chart is a bar chart that places related values atop one another. 
 
 ![Bar Chart - Stacked](http://www.frankclosset.be/d3/bar-stacked.png)
 
+![Bar Chart - Basic](http://www.frankclosset.be/d3/bar-negative-stack.png)
+
 ### 100% Stacked Bar Charts
 
-![Bar Chart - Basic](http://www.frankclosset.be/d3/bar-negative-stack.png)
+TODO
 
 ### Dual-Y Bar Charts
 
