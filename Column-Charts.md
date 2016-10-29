@@ -1,13 +1,17 @@
 A column chart displays data as vertical bars.
 
-### Basic
+### Basic Column Charts
 
 ![Column Chart - Basic](http://www.frankclosset.be/d3/column-basic.png)
 
-### Stacked column chart
+### Stacked Column Charts
 
 ![Column Chart - Stacked](http://www.frankclosset.be/d3/column-stacked.png)
 
-### Dual-X column charts
+### Dual-X Column Charts
 
 ![Column Chart - Dual Axes](http://www.frankclosset.be/d3/column-dual-axes.png)
+
+### Range Column Charts
+
+![Column Range](http://www.frankclosset.be/d3/column-range.png)
