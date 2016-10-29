@@ -61,11 +61,11 @@ If the ```marker``` property is specified, it sets the symbol that is used on li
 
 <a name="series.max" href="#series.max">#</a> series.<b>max</b>
 
-TODO
+Array of maximum data points that need to be be visualized in a range chart.
 
 <a name="series.min" href="#series.min">#</a> series.<b>min</b>
 
-TODO
+Array of minimum data points that need to be be visualized in a range chart.
 
 <a name="series.suffix" href="#series.suffix">#</a> series.<b>suffix</b>
 
