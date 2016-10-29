@@ -20,5 +20,7 @@ In case you want to display two series in a bar chart with two y-axes using a di
 
 ![Bar Chart - Dual Axes](http://www.frankclosset.be/d3/bar-dual-axes.png)
 
+### Range Bar Charts
 
+![Bar Range](http://www.frankclosset.be/d3/bar-range.png)
 
