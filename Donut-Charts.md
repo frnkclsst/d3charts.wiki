@@ -11,8 +11,10 @@ A donut chart is a [pie chart](https://github.com/frnkclsst/d3charts/wiki/pie-ch
 ### Settings
 
 ```json
-"piechart": {
-   "innerRadius": 0.6
+"plotOptions": {
+   pie: {
+      "innerRadius": 0.6
+   }
 }
 ```
 
