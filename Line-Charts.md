@@ -15,7 +15,7 @@
 ### Settings
 
 ```javascript
-plotArea: {
+plotOptions: {
    area: {
       visible: false,
       opacity: 0.2
