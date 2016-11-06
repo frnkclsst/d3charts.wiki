@@ -3,6 +3,12 @@ The title of your chart. Optionally, you can also add a subtitle which will be s
 ```js
 title: {
    align: "center",
+   border: {
+      bottom: false,
+      left: false,
+      right: false,
+      top: false
+   },
    height: 50,
    margin: 15,
    position: "top",
