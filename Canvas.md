@@ -2,6 +2,12 @@ The ```canvas``` is the area onto which your chart will be drawn. It can contain
 
 ```
 canvas: {
+   border: {
+      bottom: false,
+      left: false,
+      right: false,
+      top: false
+   },
    height: 300,
    width: 600
 }
