@@ -2,6 +2,12 @@ An area within a chart which lists the label and visual appearance of the data s
 
 ```javascript
 legend: {
+   border: {
+      bottom: false,
+      left: false,
+      right: false,
+      top: false
+   },
    height: 200,
    position: "right",
    title: "Rainfall vs Temperature",
