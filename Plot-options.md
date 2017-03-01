@@ -1,6 +1,6 @@
 ```js
 plotOptions: {
-   animate: {
+   animation: {
       duration: 2000, 
       ease: "linear"
    },
