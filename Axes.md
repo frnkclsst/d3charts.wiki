@@ -32,6 +32,8 @@ The ```gridline``` can take the following values:
 
 <a name="[xAxis | yAxis].labels.rotate" href="#[xAxis | yAxis].labels.rotate">#</a> [xAxis | yAxis].<b>labels.rotate</b>
 
+The angle in which the labels should be rotated
+
 <a name="[xAxis | yAxis].name" href="#[xAxis | yAxis].name">#</a> [xAxis | yAxis].<b>name</b>
 
 <a name="[xAxis | yAxis].orient" href="#[xAxis | yAxis].orient">#</a> [xAxis | yAxis].<b>orient</b>
