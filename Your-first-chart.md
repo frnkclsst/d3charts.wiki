@@ -1,8 +1,12 @@
+### ES2015
+
 To import this library into an ES2015 application, first install it using npm: ```npm install @sdl/d3charts --save```. 
 
 ```
 import { LineChart } from "@sdl/d3charts"
 ```
+
+### UMD
 
 The released bundle also supports UMD modules, and can be referenced in the ```<head>``` section of your web page.
 
