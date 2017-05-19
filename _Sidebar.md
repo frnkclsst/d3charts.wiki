@@ -28,5 +28,3 @@
 - [Tooltip](https://github.com/frnkclsst/d3charts/wiki/Tooltip)
 
 ### Styling your chart
-
-### [Roadmap](https://github.com/frnkclsst/d3charts/wiki/Roadmap)
