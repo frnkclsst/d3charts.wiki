@@ -47,7 +47,7 @@ Draw your chart
 
 ```js
 </script>
-   var chart = new frnk.UI.Charts.LineChart("#chart", data);
+   var chart = new Sdl.D3charts.LineChart("#chart", data);
    chart.draw();
 </script>
 ```
