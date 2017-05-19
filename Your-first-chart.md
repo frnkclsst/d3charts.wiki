@@ -1,8 +1,13 @@
-Reference the JavaScript files in the ```<head>``` section of your web page.
+To import this library into an ES2015 application, first install it using npm: ```npm install @sdl/d3charts --save```. 
+
+```
+import { LineChart } from "@sdl/d3charts"
+```
+
+The released bundle also supports UMD modules, and can be referenced in the ```<head>``` section of your web page.
 
 ```js
-<script src="js/d3.min.js"></script>
-<script src="js/d3.charts.js"></script>
+<script src="js/lib.bundle.js"></script>
 ```
 
 Add an element to which your chart will be bound
