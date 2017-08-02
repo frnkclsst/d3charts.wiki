@@ -24,7 +24,7 @@ var options = {
    }
 }
 
-var chart = new frnk.UI.Charts.LineChart("#chart", data, options);
+var chart = new Sdl.D3charts.LineChart.LineChart("#chart", data, options);
 chart.draw();
 ```
 
