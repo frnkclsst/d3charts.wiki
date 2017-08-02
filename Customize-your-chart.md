@@ -11,7 +11,7 @@ Even though not needed, you can specify custom options for your chart by definin
       }
    }; 
 
-   var chart = new frnk.UI.Charts.LineChart("#chart", data, options);
+   var chart = new new Sdl.D3charts.LineChart("#chart", data, options);
    chart.draw();
 </script>
 ```
