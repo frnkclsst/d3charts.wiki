@@ -1,30 +1,19 @@
-A bubble chart is like a [scatter chart](https://github.com/frnkclsst/d3charts/wiki/scatter-charts), but you can visualize your data with three dimensions.
-
-![Bubble Chart](http://www.frankclosset.be/d3/bubble.png)
-
-The data needs to provide a ```size``` property
+Bubble charts are a variant of `ScatterChart`. Add a `size` array to Y series to scale each marker independently.
 
 ```js
+import { ScatterChart } from "@frnkclsst/d3charts";
+
 var data = {
-   categories: {
-      format: "%s",
-      data: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
-   },
-   series: [{
-      data: [49.94, 71.53, 106.40, 129.21, 144.05, 176.07, 135.68, 148.58, 216.49, 194.11, 95.64, 54.43],
-      format: ".2f"
-   }, {
-      name: "Serie 1",
-      data: [129.94, 31.53, 16.40, 149.21, 174.05, 189.07, 235.68, 48.58, 16.49, 94.11, 55.64, 44.43],
-      size: [100, 200, 120, 45, 74.05, 89.07, 35.68, 8.58, 16.49, 4.11, 55.64, 44.43],
-      format: ".2f",
-      axis: "A"
-   }, {
-      name: "Serie 2",
-      data: [7.0, 6.9, 9.5, 14.5, 18.2, 21.5, 25.2, 26.5, 23.3, 18.3, 13.9, 9.6],
-      size: [59, 20, 220, 78, 174.05, 18.07, 65.68, 58.58, 46.49, 24.11, 5.64, 94.43],
-      format: ".1f",
-      axis: "B"
-   }]
+   categories: { format: "%s", data: ["A", "B", "C", "D"] },
+   series: [
+      { name: "X",       data: [10, 20, 30, 40] },
+      { name: "Group 1", data: [5, 15, 25, 35], size: [2, 4, 6, 8] },
+      { name: "Group 2", data: [8, 12, 22, 30], size: [3, 3, 5, 7] }
+   ]
 };
+
+var chart = new ScatterChart("#chart", data);
+chart.draw();
 ```
+
+Each `size` value is multiplied by 10 to produce the d3 symbol area. If `size` is omitted, all bubbles render at the default marker size set by `plotOptions.markers.size`.

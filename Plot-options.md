@@ -1,16 +1,16 @@
 ```js
 plotOptions: {
    animation: {
-      duration: 2000, 
+      duration: 1000,
       ease: "linear"
    },
    area: {
-      visible: true,
-      opacity: 0.3
+      visible: false,
+      opacity: 0.4
    },
    bands: {
-      innerPadding: 0.1,
-      outerPadding: 0
+      innerPadding: 0.5,
+      outerPadding: 0.5
    },
    colors: ["red", "green", "blue"],
    line: {
@@ -22,89 +22,84 @@ plotOptions: {
       type: "circle"
    },
    pie: {
-      innerRadius: 1
+      innerRadius: 0
    }
 }
 ```
-<a name="plotArea.animation.duration" href="#plotArea.animation.duration">#</a> plotArea.<b>animation.duration</b>
 
-Specifies the duration of the animation. If set to ```0```, your chart wil not be animated. By default, the duration is set to ```2000```.
+<a name="plotoptionsanimationduration" href="#plotoptionsanimationduration">#</a> plotOptions.<b>animation.duration</b>
 
-<a name="plotArea.animation.ease" href="#plotArea.animation.ease">#</a> plotArea.<b>animation.ease</b>
+Duration of the enter animation in milliseconds. Set to `0` to disable animation. Default: `1000`.
 
-Easing is a method of distorting time to control apparent motion in animation.
-- ```"linear"```
-- ```"quad"```
-- ```"cubic"```
-- ```"sin"``` 
-- ```"exp"```
-- ```"circle"```
-- ```"elastic"```
-- ```"back"```
-- ```"bounce"```
+<a name="plotoptionsanimationease" href="#plotoptionsanimationease">#</a> plotOptions.<b>animation.ease</b>
 
-<a name="plotArea.area.visible" href="#plotArea.area.visible">#</a> plotArea.<b>area.visible</b>
+Easing function applied to the enter animation:
+* `"linear"` (default)
+* `"quad"`
+* `"cubic"`
+* `"sin"`
+* `"exp"`
+* `"circle"`
+* `"elastic"`
+* `"back"`
+* `"bounce"`
 
-Boolean that specifies whether the area underneath the chart needs to be filled or not. By default, the area will not be filled. If the ```visible``` property is set to ```true```, you will get an [area chart](https://github.com/frnkclsst/d3charts/wiki/area-charts).
+<a name="plotoptionsareavisible" href="#plotoptionsareavisible">#</a> plotOptions.<b>area.visible</b>
 
-<a name="plotArea.area.opacity" href="#plotArea.area.opacity">#</a> plotArea.<b>area.opacity</b>
+Boolean. When `true`, the area beneath each line is filled. Default: `false`. See [Area charts](https://github.com/frnkclsst/d3charts/wiki/Area-Charts).
 
-The opacity of the colored area under an area chart series. This is a value between ```0```, which is is fully transparent, and ```1```, which is fully opaque. The default is set to ```0.3```.
+<a name="plotoptionsareaopacity" href="#plotoptionsareaopacity">#</a> plotOptions.<b>area.opacity</b>
 
-<a name="plotArea.bands.innerPadding" href="#plotArea.bands.innerPadding">#</a> plotArea.<b>bands.innerPadding</b>
+Opacity of the filled area. `0` is fully transparent, `1` is fully opaque. Default: `0.4`.
 
-TODO
+<a name="plotoptionsbandsinnerpadding" href="#plotoptionsbandsinnerpadding">#</a> plotOptions.<b>bands.innerPadding</b>
 
-<a name="plotArea.bands.outerPadding" href="#plotArea.bands.outerPadding">#</a> plotArea.<b>bands.outerPadding</b>
+Fraction of the band width reserved as gap between bands (0–1). Default: `0.5`.
 
-TODO
+<a name="plotoptionsbandsouterpadding" href="#plotoptionsbandsouterpadding">#</a> plotOptions.<b>bands.outerPadding</b>
 
-<a name="plotArea.colors" href="#plotArea.colors">#</a> plotArea.<b>colors</b>
+Fraction of the band width reserved as gap at the outer edges (0–1). Default: `0.5`.
 
-An array of colors that should be used. You can use either color names or there hexadecimal equivalent. If not provided a default color palette will be used.
+<a name="plotoptionscolors" href="#plotoptionscolors">#</a> plotOptions.<b>colors</b>
 
-<a name="plotArea.line.interpolation" href="#plotArea.line.interpolation">#</a> plotArea.<b>line.interpolation</b>
+Ordered list of CSS color strings assigned to series in order. Cycles automatically when there are more series than colors. If not provided, a built-in 20-color palette is used.
 
-The ```interpolation``` property defines how lines in your chart will be rendered. The following options are available 
-* ```"linear"``` - piece-wise linear segments, as in a polyline.
-* ```"linear-closed"``` - close the linear segments to form a polygon.
-* ```"step-before"``` - alternate between vertical and horizontal segments, as in a step function.
+<a name="plotoptionslineinterpolation" href="#plotoptionslineinterpolation">#</a> plotOptions.<b>line.interpolation</b>
 
-  ![Area Chart - Step Before](http://www.frankclosset.be/d3/area-stepbefore.png)
+Controls the curve used to draw line and area shapes:
+* `"linear"` (default) — straight segments between points
+* `"basis"` — B-spline
+* `"cardinal"` — Cardinal spline
+* `"catmull-rom"` — Catmull-Rom spline
+* `"natural"` — natural cubic spline
+* `"monotone"` / `"monotone-x"` — monotone cubic (preserves monotonicity)
+* `"step"` — step function at midpoint
+* `"step-before"` — step before each point
+* `"step-after"` — step after each point
 
-* ```"step-after"``` - alternate between horizontal and vertical segments, as in a step function.
-* ```"basis"``` - a B-spline, with control point duplication on the ends.
-* ```"basis-open"``` - an open B-spline; may not intersect the start or end.
-* ```"basis-closed"``` - a closed B-spline, as in a loop.
-* ```"bundle"``` - equivalent to basis, except the tension parameter is used to straighten the spline.
-* ```"cardinal"``` - a Cardinal spline, with control point duplication on the ends.
+<a name="plotoptionsmarkersvisible" href="#plotoptionsmarkersvisible">#</a> plotOptions.<b>markers.visible</b>
 
-  ![Area Chart - Spline](http://www.frankclosset.be/d3/area-spline.png)
+Boolean. When `true`, a marker is shown at each data point on line and scatter charts. Default: `true`.
 
-* ```"cardinal-open"``` - an open Cardinal spline; may not intersect the start or end, but will intersect other control points.
-* ```"cardinal-closed"``` - a closed Cardinal spline, as in a loop.
-* ```"monotone"``` - cubic interpolation that preserves monotonicity in y.
+<a name="plotoptionsmarkerssize" href="#plotoptionsmarkerssize">#</a> plotOptions.<b>markers.size</b>
 
-<a name="plotArea.markers.visible" href="#plotArea.markers.visible">#</a> plotArea.<b>markers.visible</b>
+Marker size. The value is multiplied by 10 to produce the d3 symbol area. Default: `6`.
 
-If the ```visible``` property is set to ```true```, a marker will be shown for each data point on the line. 
+<a name="plotoptionsmarkerstype" href="#plotoptionsmarkerstype">#</a> plotOptions.<b>markers.type</b>
 
-<a name="plotArea.markers.size" href="#plotArea.markers.size">#</a> plotArea.<b>markers.size</b>
+Marker shape applied to all series:
+* `"circle"` (default)
+* `"cross"` — Greek cross or plus sign
+* `"diamond"` — rhombus
+* `"square"` — axis-aligned square
+* `"triangle-down"` — downward-pointing equilateral triangle
+* `"triangle-up"` — upward-pointing equilateral triangle
+* `"mixed"` — cycles through all shapes; useful for distinguishing series without relying on colour alone
 
-The size of the marker in pixels.
+Per-series override: set `marker` on the individual serie. See [series.marker](https://github.com/frnkclsst/d3charts/wiki/Load-your-data#seriesmarker).
 
-<a name="plotArea.markers.type" href="#plotArea.markers.type">#</a> plotArea.<b>markers.type</b>
+<a name="plotoptionspieinnerradius" href="#plotoptionspieinnerradius">#</a> plotOptions.<b>pie.innerRadius</b>
 
-If the ```marker.type``` property is specified, it sets the symbol that is used on line charts. If not provided every serie will have a different symbol. The following marker types are supported:
-* ```"circle"``` - a circle.
-* ```"cross"``` - a Greek cross or plus sign.
-* ```"diamond"``` - a rhombus.
-* ```"square"``` - an axis-aligned square.
-* ```"triangle-down"``` - a downward-pointing equilateral triangle.
-* ```"triangle-up"``` - an upward-pointing equilateral triangle.
+Fraction of the outer radius cut out as the donut hole (0–1). Default: `0` (full pie). Any value between `0` and `1` creates a donut hole proportional to the outer radius.
 
-If you want, you can also override this behavior by specifying a marker type on the serie itself. See [series.items.marker](https://github.com/frnkclsst/d3charts/wiki/Series#series.items.marker)
-
-<a name="plotArea.pie.innerRadius" href="#plotArea.pie.innerRadius">#</a> plotArea.<b>pie.innerRadius</b>
-
-if the ```innerRadius``` property is set to ```1```, you will get a [pie chart](https://github.com/frnkclsst/d3charts/wiki/pie-charts). Any value lower than ```1``` will provide a [donut chart](https://github.com/frnkclsst/d3charts/wiki/donut-charts).
+Use the `DonutChart` class as a convenient alternative to setting `innerRadius` manually — it presets `innerRadius` to `0.6`.

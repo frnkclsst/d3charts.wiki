@@ -1,6 +1,6 @@
-The ```canvas``` is the area onto which your chart will be drawn. It can contain a title, a legend and a plot area.
+The `canvas` is the area onto which your chart will be drawn. It contains the title area, legend area, and plot area.
 
-```
+```js
 canvas: {
    border: {
       bottom: false,
@@ -8,15 +8,17 @@ canvas: {
       right: false,
       top: false
    },
-   height: 300,
-   width: 600
+   height: 0,
+   width: 0
 }
 ```
 
-<a name="canvas.height" href="#canvas.height">#</a> canvas.<b>height</b>
+<a name="canvasheight" href="#canvasheight">#</a> canvas.<b>height</b>
 
-Specifies the ```height``` of your ```canvas```. By default, the ```height``` is defined and taken from your css, otherwise this value will be taken instead.
+Specifies the height of the canvas in pixels. The default is `0`, which means the container's computed height is used. Set this only when the container has no intrinsic height.
 
-<a name="canvas.width" href="#canvas.width">#</a> canvas.<b>width</b>
+<a name="canvaswidth" href="#canvaswidth">#</a> canvas.<b>width</b>
 
-Specifies the ```width``` of your ```canvas```. By default, the ```width``` is defined and taken from your css, otherwise this value will be taken instead.
+Specifies the width of the canvas in pixels. The default is `0`, which means the container's computed width is used.
+
+> Sizing the container via CSS is recommended. `canvas.height` / `canvas.width` are fallbacks only.

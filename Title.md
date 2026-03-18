@@ -1,8 +1,8 @@
-The title of your chart. Optionally, you can also add a subtitle which will be shown beneath it.
+The title area of your chart. Optionally, you can also add a subtitle which will be shown beneath it.
 
 ```js
 titleArea: {
-   align: "center",
+   align: "left",
    border: {
       bottom: false,
       left: false,
@@ -17,30 +17,30 @@ titleArea: {
 }
 ```
 
-<a name="title.align" href="#title.align">#</a> title.<b>align</b>
+<a name="titleareaalign" href="#titleareaalign">#</a> titleArea.<b>align</b>
 
-Aligns to title inside the title area. 
-- ```"left"```, 
-- ```"center"``` - defaults to ```"center"``` if no value is provided. 
-- ```"right"``` 
+Aligns the title inside the title area:
+* `"left"` (default)
+* `"center"`
+* `"right"`
 
-<a name="title.height" href="#title.height">#</a> title.<b>height</b>
+<a name="titleareaheight" href="#titleareaheight">#</a> titleArea.<b>height</b>
 
-Specifies the height of the title area in pixels.
+Height of the title area in pixels. Set to a value like `50` to show the title. The title area is hidden when `height` is `0`.
 
-<a name="title.margin" href="#title.margin">#</a> title.<b>margin</b>
+<a name="titleareamargin" href="#titleareamargin">#</a> titleArea.<b>margin</b>
 
-Additional margin that will be added in front of the title when the ```align``` equals ```left```, or to the right when the ```align``` property equals ```right```. 
+Additional left/right margin offset before alignment is applied. Default: `15`.
 
-<a name="title.position" href="#title.position">#</a> title.<b>position</b>
+<a name="titleareaposition" href="#titleareaposition">#</a> titleArea.<b>position</b>
 
-- ```"top"```: title displayed at the top of the chart
-- ```"bottom"```: title displayed at the bottom of the chart
+* `"top"` — title displayed above the chart (default)
+* `"bottom"` — title displayed below the chart
 
-<a name="title.subtitle" href="#title.subtitle">#</a> title.<b>subtitle</b>
+<a name="titleareasubtitle" href="#titleareasubtitle">#</a> titleArea.<b>subtitle</b>
 
-Subtitle which will be shown beneath the main title.
+Secondary text shown beneath the main title.
 
-<a name="title.text" href="#title.text">#</a> title.<b>text</b>
+<a name="titleareatext" href="#titleareatext">#</a> titleArea.<b>text</b>
 
-Title text.
+Main title text.

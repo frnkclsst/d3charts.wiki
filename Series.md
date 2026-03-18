@@ -1,28 +1,23 @@
+Options applied uniformly to data labels across all series.
 
-```
+```js
 series: {
-   labels: { 
-      format: ".4f"
-      rotate: true,
-      visible: true
+   labels: {
+      format: ".1f",
+      rotate: false,
+      visible: false
    }
 }
 ```
 
-<a name="series.labels.format" href="#series.labels.format">#</a> series.<b>labels.format<b>
+<a name="serieslabelsformat" href="#serieslabelsformat">#</a> series.<b>labels.format</b>
 
-Formats the value that is displayed. Allowed values are:
-* strings: ```"%s"```
-* numbers: see [d3.format](https://github.com/d3/d3-3.x-api-reference/blob/master/Formatting.md#d3_format)
-* time: see [d3.time.format](https://github.com/d3/d3-3.x-api-reference/blob/master/Time-Formatting#format)
+A [d3-format](https://d3js.org/d3-format) string overriding each series' own `format` for labels. Default: `""` (uses the series' own format).
 
-This can be overridden when [loading your data](https://github.com/frnkclsst/d3charts/wiki/Loading-your-data#series.items.format).
+<a name="serieslabelsrotate" href="#serieslabelsrotate">#</a> series.<b>labels.rotate</b>
 
-<a name="series.labels.rotate" href="#series.labels.rotate">#</a> series.<b>labels.rotate<b>
+Boolean. Rotate labels 90°. Useful for narrow column and bar charts. Default: `false`.
 
-Rotates the labels. Only implemented for column charts
+<a name="serieslabelsvisible" href="#serieslabelsvisible">#</a> series.<b>labels.visible</b>
 
-<a name="series.labels.visible" href="#series.labels.visible">#</a> series.<b>labels.visible<b>
-
-Shows labels with the value on the chart.
-
+Boolean. Render value labels at each data point. Default: `false`.

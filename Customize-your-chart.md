@@ -1,17 +1,21 @@
-Even though not needed, you can specify custom options for your chart by defining a JavaScript object and passing custom options found under the "Chart Options" section to it. If you don't provide options, a default theme will be used.
+All charts accept an optional third argument — a configuration object. If you don't provide options, sensible defaults are applied. See the individual Chart Options pages for all available properties.
 
-```javascript
-</script>
-   var data = {
-      ...
-   };
-   var options = {
-      plotArea: {
-         padding: 20
-      }
-   }; 
+```html
+<script type="module">
+  import { LineChart, GridLineType } from "@frnkclsst/d3charts";
 
-   var chart = new Sdl.D3charts.LineChart("#chart", data, options);
-   chart.draw();
+  var data = { ... };
+
+  var options = {
+     titleArea: { text: "Monthly Temperature", height: 50 },
+     legendArea: { title: "City", width: 120 },
+     yAxis: { gridlines: GridLineType.Major, title: { text: "°C" } },
+     plotOptions: {
+        markers: { visible: true, type: "circle" }
+     }
+  };
+
+  var chart = new LineChart("#chart", data, options);
+  chart.draw();
 </script>
 ```

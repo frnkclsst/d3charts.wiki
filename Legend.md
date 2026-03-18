@@ -1,24 +1,38 @@
-An area within a chart which lists the label and visual appearance of the data series in the chart. 
+An area within a chart that lists the label and visual appearance of each data series.
 
-```javascript
-legend: {
+```js
+legendArea: {
    border: {
       bottom: false,
       left: false,
       right: false,
       top: false
    },
-   height: 200,
+   height: 0,
    position: "right",
    title: "Rainfall vs Temperature",
-   width: 200
+   width: 150
 }
 ```
 
-<a name="legend.height" href="#legend.height">#</a> legend.<b>height</b>
+> **Note:** The option key is `legendArea` (not `legend`).
 
-<a name="legend.position" href="#legend.position">#</a> legend.<b>position</b>
+<a name="legendareaheight" href="#legendareaheight">#</a> legendArea.<b>height</b>
 
-<a name="legend.title" href="#legend.title">#</a> legend.<b>title</b>
+Height of the legend area in pixels. Relevant when `position` is `"top"` or `"bottom"`.
 
-<a name="legend.width" href="#legend.width">#</a> legend.<b>width</b>
+<a name="legendareaposition" href="#legendareaposition">#</a> legendArea.<b>position</b>
+
+Where the legend sits relative to the chart:
+* `"right"` (default)
+* `"left"`
+* `"top"`
+* `"bottom"`
+
+<a name="legendareatitle" href="#legendareatitle">#</a> legendArea.<b>title</b>
+
+Optional heading displayed above the legend items.
+
+<a name="legendareawidth" href="#legendareawidth">#</a> legendArea.<b>width</b>
+
+Width of the legend area in pixels. Set to a value like `150` to show the legend. A width of `0` hides the legend.

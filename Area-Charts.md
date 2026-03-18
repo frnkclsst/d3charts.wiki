@@ -1,29 +1,52 @@
-An area chart is similar to a [line chart](https://github.com/frnkclsst/d3charts/wiki/line-charts), but it fills the area underneath the line.
+There is no separate `AreaChart` class. Enable area fill on any line chart via `plotOptions.area.visible: true`.
 
-### Basic Area Charts
+### Basic area chart
 
-![Area Chart - Basic](http://www.frankclosset.be/d3/area-basic.png)
+```js
+import { LineChart } from "@frnkclsst/d3charts";
 
-### Stacked Area Charts
+var chart = new LineChart("#chart", data, {
+   plotOptions: { area: { visible: true, opacity: 0.4 } }
+});
+chart.draw();
+```
 
-You can also stack your series atop one another instead. In this case, the values at the x-axis are summed. 
+### Stacked area chart
 
-![Area Chart - Stacked](http://www.frankclosset.be/d3/area-stacked.png)
+```js
+import { StackedLineChart } from "@frnkclsst/d3charts";
 
-### 100% Stacked Area Charts
+var chart = new StackedLineChart("#chart", data, {
+   plotOptions: { area: { visible: true } }
+});
+chart.draw();
+```
 
-Stacked area charts also support 100% stacking. In this case, each value is re-scaled in order to add up to 100%. 
+### 100% stacked area chart
 
-![Area Chart - 100% Stacked](http://www.frankclosset.be/d3/area-100stacked.png)
+```js
+import { StackedPercentLineChart } from "@frnkclsst/d3charts";
 
-### Dual-X Area Charts
+var chart = new StackedPercentLineChart("#chart", data, {
+   plotOptions: { area: { visible: true } }
+});
+chart.draw();
+```
 
-![Area Chart - Dual Axes](http://www.frankclosset.be/d3/area-dual-axes.png)
+### Range area chart
 
-### Range Area Charts
+Add `min` and `max` arrays to a series (omit `data`). Enable area fill.
 
-![Area Range](http://www.frankclosset.be/d3/area-range.png)
+```js
+var data = {
+   categories: { format: "%s", data: ["Jan", "Feb", "Mar"] },
+   series: [
+      { name: "Temp range", min: [2, 4, 8], max: [9, 14, 22] }
+   ]
+};
 
-### Settings
-
-See [Plot Options](https://github.com/frnkclsst/d3charts/wiki/Plot-options)
+var chart = new LineChart("#chart", data, {
+   plotOptions: { area: { visible: true } }
+});
+chart.draw();
+```

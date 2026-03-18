@@ -1,4 +1,4 @@
-The ```plotArea``` is the area onto which your actual chart will be drawn.
+The `plotArea` is the rectangular region where the actual chart is rendered, inside the axes.
 
 ```js
 plotArea: {
@@ -12,12 +12,10 @@ plotArea: {
 }
 ```
 
-<a name="plotArea.border" href="#plotArea.border">#</a> plotArea.<b>border</b>
+<a name="plotareaborder" href="#plotareaborder">#</a> plotArea.<b>border</b>
 
-TODO
+Controls which sides of the plot area have a visible border line. Each side (`top`, `right`, `bottom`, `left`) defaults to `false`.
 
-<a name="plotArea.padding" href="#plotArea.padding">#</a> plotArea.<b>padding</b>
+<a name="plotareapadding" href="#plotareapadding">#</a> plotArea.<b>padding</b>
 
-The ```padding``` property is used to generate space around your chart. At this moment in time, the value provided to the ```padding``` property will be applied for each side of the plot area (left, right, top, and bottom).
-
-If no value is provided, no padding will be applied.
+Uniform padding in pixels inside the plot area, applied to all four sides. Default: `20`.

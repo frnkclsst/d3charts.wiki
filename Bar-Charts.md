@@ -1,28 +1,42 @@
-A bar chart displays data as horizontal bars. It behaves the same way as column charts, only the x- and y-axis are switched.
+A bar chart displays data as horizontal bars. It is the transposed equivalent of a column chart — the X axis carries data values and the Y axis carries category labels.
 
-### Basic Bar Charts
+### `BarChart`
 
-![Bar Chart - Basic](http://www.frankclosset.be/d3/bar-basic.png)
+```js
+import { BarChart, GridLineType } from "@frnkclsst/d3charts";
 
-### Stacked Bar Charts
+var chart = new BarChart("#chart", data, {
+   xAxis: { gridlines: GridLineType.Major }
+});
+chart.draw();
+```
 
-A stacked bar chart is a bar chart that places related values atop one another. If there are any negative values, they are stacked in reverse order below the chart's axis baseline. 
+### `StackedBarChart`
 
-![Bar Chart - Stacked](http://www.frankclosset.be/d3/bar-stacked.png)
+Bars are stacked horizontally to show absolute totals.
 
-![Bar Chart - Basic](http://www.frankclosset.be/d3/bar-negative-stack.png)
+```js
+import { StackedBarChart } from "@frnkclsst/d3charts";
 
-### 100% Stacked Bar Charts
+var chart = new StackedBarChart("#chart", data);
+chart.draw();
+```
 
-TODO
+### `StackedPercentBarChart`
 
-### Dual-Y Bar Charts
+Bars are stacked horizontally and normalised to 100%.
 
-In case you want to display two series in a bar chart with two y-axes using a different scale.
+```js
+import { StackedPercentBarChart } from "@frnkclsst/d3charts";
 
-![Bar Chart - Dual Axes](http://www.frankclosset.be/d3/bar-dual-axes.png)
+var chart = new StackedPercentBarChart("#chart", data);
+chart.draw();
+```
 
-### Range Bar Charts
+### Range bar charts
 
-![Bar Range](http://www.frankclosset.be/d3/bar-range.png)
+Supply `min` and `max` instead of `data` in a series. Each bar spans the min–max range.
 
+```js
+series: [{ name: "Range", min: [2, 5, 8], max: [10, 15, 20] }]
+```

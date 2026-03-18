@@ -1,21 +1,42 @@
-A column chart displays data as vertical bars.
+A column chart displays data as vertical bars. Multiple series are grouped side-by-side within each category band.
 
-### Basic Column Charts
+### `ColumnChart`
 
-![Column Chart - Basic](http://www.frankclosset.be/d3/column-basic.png)
+```js
+import { ColumnChart, GridLineType } from "@frnkclsst/d3charts";
 
-### Stacked Column Charts
+var chart = new ColumnChart("#chart", data, {
+   yAxis: { gridlines: GridLineType.Major }
+});
+chart.draw();
+```
 
-![Column Chart - Stacked](http://www.frankclosset.be/d3/column-stacked.png)
+### `StackedColumnChart`
 
-### 100% Stacked Column Charts
+Series are stacked vertically to show absolute totals.
 
-TODO
+```js
+import { StackedColumnChart } from "@frnkclsst/d3charts";
 
-### Dual-X Column Charts
+var chart = new StackedColumnChart("#chart", data);
+chart.draw();
+```
 
-![Column Chart - Dual Axes](http://www.frankclosset.be/d3/column-dual-axes.png)
+### `StackedPercentColumnChart`
 
-### Range Column Charts
+Columns are stacked and normalised to 100%.
 
-![Column Range](http://www.frankclosset.be/d3/column-range.png)
+```js
+import { StackedPercentColumnChart } from "@frnkclsst/d3charts";
+
+var chart = new StackedPercentColumnChart("#chart", data);
+chart.draw();
+```
+
+### Range column charts
+
+Supply `min` and `max` instead of `data` in a series. Each column spans the min–max range rather than growing from zero.
+
+```js
+series: [{ name: "Range", min: [2, 5, 8], max: [10, 15, 20] }]
+```

@@ -1,67 +1,91 @@
-An x-axis and an y-axis are shown by default in all chart types, but the pie chart. 
+An x-axis and a y-axis are shown by default in all chart types except pie and donut charts.
 
-You can have maximum 2 axes per axis type. If you have dual axes with a different scale defined, it's important that its ```name``` matches the name defined on a serie. Axes will be positioned dynamically based on its size.
+You can have up to 2 axes per axis type by passing an array. If you use dual axes with different scales, set a `name` on each axis and match it on the series via `series.axis`. Axes are positioned dynamically based on their size.
 
-```json
-"xAxis": {
-   "gridlines": "none",
-   "labels": {
-      "format": "%",
-      "rotate": 0
-   },
-   "name": "Year",
-   "orient": "top",
-   "tickmarks": true,
-   "title": {
-      "align": "center",
-      "text": "Year"
+```js
+import { GridLineType } from "@frnkclsst/d3charts";
+
+var options = {
+   xAxis: {
+      gridlines: GridLineType.None,
+      labels: {
+         format: "",
+         rotate: 0
+      },
+      name: "Year",
+      orient: "bottom",
+      tickmarks: false,
+      title: {
+         align: "center",
+         text: "Year"
+      }
    }
-}
+};
 ```
 
-<a name="[xAxis | yAxis].gridlines" href="#[xAxis | yAxis.gridlines">#</a> [xAxis | yAxis].<b>gridlines</b>
+### Multiple axes
 
-Gridlines are collections of horizontal and/or vertical lines that divide a chart into a grid. This makes it easier for users to read values on the chart. 
+Pass an array to `xAxis` or `yAxis` to create dual axes:
 
-The ```gridline``` can take the following values:
-* ```"none"``` - no gridlines are drawn
-* ```"minor"``` - not implemented yet
-* ```"major"``` - a gridline is drawn on every tickmark
+```js
+var options = {
+   yAxis: [
+      { name: "Rainfall",    orient: "left",  gridlines: GridLineType.Major },
+      { name: "Temperature", orient: "right" }
+   ]
+};
+```
 
-<a name="[xAxis | yAxis].labels.format" href="#[xAxis | yAxis].labels.format">#</a> [xAxis | yAxis].<b>labels.format</b>
+<a name="xaxis--yaxisgridlines" href="#xaxis--yaxisgridlines">#</a> [xAxis | yAxis].<b>gridlines</b>
 
-<a name="[xAxis | yAxis].labels.rotate" href="#[xAxis | yAxis].labels.rotate">#</a> [xAxis | yAxis].<b>labels.rotate</b>
+Gridlines are collections of horizontal and/or vertical lines that divide a chart into a grid, making it easier to read values.
 
-The angle in which the labels should be rotated
+Import `GridLineType` from `@frnkclsst/d3charts`. The `gridlines` property accepts:
+* `GridLineType.None` — no gridlines are drawn (default)
+* `GridLineType.Major` — a gridline is drawn on every major tick
 
-<a name="[xAxis | yAxis].name" href="#[xAxis | yAxis].name">#</a> [xAxis | yAxis].<b>name</b>
+<a name="xaxis--yaxislabelsformat" href="#xaxis--yaxislabelsformat">#</a> [xAxis | yAxis].<b>labels.format</b>
 
-<a name="[xAxis | yAxis].orient" href="#[xAxis | yAxis].orient">#</a> [xAxis | yAxis].<b>orient</b>
+A [d3-format](https://d3js.org/d3-format) or [d3-time-format](https://d3js.org/d3-time-format) string for tick labels.
 
-Specifies the position of the axis. 
+<a name="xaxis--yaxislabelsrotate" href="#xaxis--yaxislabelsrotate">#</a> [xAxis | yAxis].<b>labels.rotate</b>
 
-The following orientations are supported for an x-axis :
-* ```"top"``` - horizontal axis with ticks above the domain path
-* ```"bottom"``` - horizontal axis with ticks below the domain path - default
+The angle in degrees at which the labels are rotated.
 
-The following orientations are supported for an y-axis:
-* ```"left"``` - vertical axis with ticks to the left of the domain path - default
-* ```"right"``` - vertical axis with ticks to the right of the domain path
+<a name="xaxis--yaxisname" href="#xaxis--yaxisname">#</a> [xAxis | yAxis].<b>name</b>
 
+Axis identifier. Used to bind series via `series.axis` in multi-axis charts.
 
-If no value is specified for the ```orient``` property, the orientation defaults to ```"bottom"```.
+<a name="xaxis--yaxisorient" href="#xaxis--yaxisorient">#</a> [xAxis | yAxis].<b>orient</b>
 
-<a name="[xAxis | yAxis].tickmarks" href="#[xAxis | yAxis].tickmarks">#</a> [xAxis | yAxis].<b>tickmarks</b>
+Specifies the position of the axis.
 
-<a name="xAxis.title.align" href="#xAxis.title.align">#</a> xAxis.<b>title.align</b>
+For an x-axis:
+* `"bottom"` — ticks below the domain path (default)
+* `"top"` — ticks above the domain path
 
-Aligns the title of the axis. By default, the title will be centered.
+For a y-axis:
+* `"left"` — ticks to the left of the domain path (default)
+* `"right"` — ticks to the right of the domain path
 
-Allowed values are:
-* ```"left"```
-* ```"center"```
-* ```"right"```
+<a name="xaxis--yaxistickmarks" href="#xaxis--yaxistickmarks">#</a> [xAxis | yAxis].<b>tickmarks</b>
 
-<a name="[xAxis | yAxis].title.text" href="#[xAxis | yAxis].title.text">#</a> [xAxis | yAxis].<b>title.text</b>
+Boolean. Draw tick marks at each label. Defaults to `false`.
 
-<a name="yAxis.title.valign" href="#yAxis.title.valign">#</a> yAxis.<b>title.valign</b>
+<a name="xaxis--yaxistitlealign" href="#xaxis--yaxistitlealign">#</a> [xAxis | yAxis].<b>title.align</b>
+
+Horizontal alignment of the axis title:
+* `"left"`
+* `"center"` (default)
+* `"right"`
+
+<a name="xaxis--yaxistitletext" href="#xaxis--yaxistitletext">#</a> [xAxis | yAxis].<b>title.text</b>
+
+Axis title label text.
+
+<a name="yaxistitlevalign" href="#yaxistitlevalign">#</a> yAxis.<b>title.valign</b>
+
+Vertical alignment for Y axis titles:
+* `"top"`
+* `"middle"` (default)
+* `"bottom"`

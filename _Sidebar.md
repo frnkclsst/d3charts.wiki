@@ -1,21 +1,21 @@
-### Getting Started 
+### Getting Started
 - [Install](https://github.com/frnkclsst/d3charts/wiki/Install)
-- [Your First Chart](https://github.com/frnkclsst/d3charts/wiki/Your-First-Chart)
+- [Your First Chart](https://github.com/frnkclsst/d3charts/wiki/Your-first-chart)
 - [Load your data](https://github.com/frnkclsst/d3charts/wiki/Load-your-data)
 - [Customize your chart](https://github.com/frnkclsst/d3charts/wiki/Customize-your-chart)
 - [Specify your chart size](https://github.com/frnkclsst/d3charts/wiki/Specify-your-chart-size)
 
 ### Supported Chart Types
-- [Area charts](https://github.com/frnkclsst/d3charts/wiki/area-charts)
-- [Bar charts](https://github.com/frnkclsst/d3charts/wiki/bar-charts)
-- [Bubble charts](https://github.com/frnkclsst/d3charts/wiki/bubble-charts)
-- [Combo charts](https://github.com/frnkclsst/d3charts/wiki/combo-charts)
-- [Column charts](https://github.com/frnkclsst/d3charts/wiki/column-charts)
-- [Donut charts](https://github.com/frnkclsst/d3charts/wiki/donut-charts)
-- [Line charts](https://github.com/frnkclsst/d3charts/wiki/line-charts)
-- [Pie charts](https://github.com/frnkclsst/d3charts/wiki/pie-charts)
-- [Range charts](https://github.com/frnkclsst/d3charts/wiki/range-charts)
-- [Scatter charts](https://github.com/frnkclsst/d3charts/wiki/scatter-charts)
+- [Area charts](https://github.com/frnkclsst/d3charts/wiki/Area-Charts)
+- [Bar charts](https://github.com/frnkclsst/d3charts/wiki/Bar-Charts)
+- [Bubble charts](https://github.com/frnkclsst/d3charts/wiki/Bubble-Charts)
+- [Combo charts](https://github.com/frnkclsst/d3charts/wiki/Combo-Charts)
+- [Column charts](https://github.com/frnkclsst/d3charts/wiki/Column-Charts)
+- [Donut charts](https://github.com/frnkclsst/d3charts/wiki/Donut-Charts)
+- [Line charts](https://github.com/frnkclsst/d3charts/wiki/Line-Charts)
+- [Pie charts](https://github.com/frnkclsst/d3charts/wiki/Pie-Charts)
+- [Range charts](https://github.com/frnkclsst/d3charts/wiki/Range-Charts)
+- [Scatter charts](https://github.com/frnkclsst/d3charts/wiki/Scatter-Charts)
 
 ### Chart Options
 - [Axes](https://github.com/frnkclsst/d3charts/wiki/Axes)
@@ -26,5 +26,3 @@
 - [Series](https://github.com/frnkclsst/d3charts/wiki/Series)
 - [Title](https://github.com/frnkclsst/d3charts/wiki/Title)
 - [Tooltip](https://github.com/frnkclsst/d3charts/wiki/Tooltip)
-
-### Styling your chart
