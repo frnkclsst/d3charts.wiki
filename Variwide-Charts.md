@@ -2,10 +2,10 @@ A variwide chart is a column chart in which each column's **width** encodes a se
 
 A common use case is comparing labour cost per hour (height) across countries while also showing each country's economic size via GDP (width).
 
-### `VariwideChart`
+### `VariwideColumnChart`
 
 ```js
-import { VariwideChart, GridLineType } from "@frnkclsst/d3charts";
+import { VariwideColumnChart, GridLineType } from "@frnkclsst/d3charts";
 
 var data = {
    categories: {
@@ -22,7 +22,7 @@ var data = {
    }]
 };
 
-var chart = new VariwideChart("#chart", data, {
+var chart = new VariwideColumnChart("#chart", data, {
    titleArea: { text: "Labour Costs in Europe, 2023", height: 50 },
    legendArea: { width: 0 },
    yAxis: [{ gridlines: GridLineType.Major, title: { text: "€ per hour worked" } }],
@@ -40,7 +40,7 @@ chart.draw();
 | `series[0].data` | ✓ | Primary values — determine column **height** |
 | `series[0].weight` | ✓ | Weight values — determine column **width** (proportional to total) |
 
-> **Note:** `VariwideChart` is designed for a single series. The `weight` array must have the same length as `categories.data`.
+> **Note:** `VariwideColumnChart` is designed for a single series. The `weight` array must have the same length as `categories.data`.
 
 ### How widths are calculated
 

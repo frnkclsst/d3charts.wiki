@@ -90,7 +90,7 @@ Controls how this series is rendered in a `ComboChart`. Must be `"column"` or `"
 
 <a name="series.weight" href="#series.weight">#</a> series.<b>weight</b>
 
-Array of column-width weights for `VariwideChart` — one value per category. Each column's width is proportional to its weight relative to the total weight of all columns. A typical use case is encoding a second quantitative dimension such as population or GDP alongside the primary value on the Y axis.
+Array of column-width weights for `VariwideColumnChart` — one value per category. Each column's width is proportional to its weight relative to the total weight of all columns. A typical use case is encoding a second quantitative dimension such as population or GDP alongside the primary value on the Y axis.
 
 ```javascript
 series: [{
@@ -100,4 +100,4 @@ series: [{
 }]
 ```
 
-Ignored by all chart types other than `VariwideChart`.
+Ignored by all chart types other than `VariwideColumnChart`.
