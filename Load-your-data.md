@@ -87,3 +87,17 @@ Text appended after the formatted value in the tooltip, e.g. `" mm"` or `" °C"`
 <a name="series.type" href="#series.type">#</a> series.<b>type</b>
 
 Controls how this series is rendered in a `ComboChart`. Must be `"column"` or `"line"`. Series without a `type` are skipped.
+
+<a name="series.weight" href="#series.weight">#</a> series.<b>weight</b>
+
+Array of column-width weights for `VariwideChart` — one value per category. Each column's width is proportional to its weight relative to the total weight of all columns. A typical use case is encoding a second quantitative dimension such as population or GDP alongside the primary value on the Y axis.
+
+```javascript
+series: [{
+   name: "Labour cost",
+   data:   [52, 48, 37],   // column height (€/hr)
+   weight: [594, 627, 4444] // column width (GDP, billion USD)
+}]
+```
+
+Ignored by all chart types other than `VariwideChart`.
