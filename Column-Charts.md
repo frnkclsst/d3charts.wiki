@@ -74,15 +74,5 @@ var chart = new VariwideColumnChart("#chart", data, {
 });
 chart.draw();
 ```
-
-**Data requirements**
-
-| Field | Required | Description |
-|-------|----------|-------------|
-| `categories.data` | ✓ | One label per column |
-| `series[0].data` | ✓ | Primary values — determine column **height** |
-| `series[0].weight` | ✓ | Weight values — determine column **width** (proportional to total) |
-
 > **Note:** `VariwideColumnChart` is designed for a single series. The `weight` array must have the same length as `categories.data`.
 
-Each column's pixel width is `weight_i / sum(all weights) × plotAreaWidth`. Tick marks on the x-axis are placed at the midpoint of each column, so label spacing is non-uniform. Use `xAxis.labels.rotate` to avoid overlap when there are many categories. Hide the legend with `legendArea: { width: 0 }` — with per-column colours a series legend is not meaningful.
