@@ -11,7 +11,7 @@ All charts accept an optional third argument — a configuration object. If you 
      legendArea: { title: "City", width: 120 },
      yAxis: { gridlines: GridLineType.Major, title: { text: "°C" } },
      plotOptions: {
-        markers: { visible: true, type: "circle" }
+        markers: { visible: true, type: MarkerTypes.Circle }
      }
   };
 
