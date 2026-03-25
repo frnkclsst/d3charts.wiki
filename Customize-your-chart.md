@@ -2,14 +2,14 @@ All charts accept an optional third argument — a configuration object. If you 
 
 ```html
 <script type="module">
-  import { LineChart, GridLineType, MarkerTypes } from "@frnkclsst/d3charts";
+  import { LineChart, GridLineTypes, MarkerTypes } from "@frnkclsst/d3charts";
 
   var data = { ... };
 
   var options = {
      titleArea: { text: "Monthly Temperature", height: 50 },
      legendArea: { title: "City", width: 120 },
-     yAxis: { gridlines: GridLineType.Major, title: { text: "°C" } },
+     yAxis: { gridlines: GridLineTypes.Major, title: { text: "°C" } },
      plotOptions: {
         markers: { visible: true, type: MarkerTypes.Circle }
      }
