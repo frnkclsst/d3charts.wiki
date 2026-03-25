@@ -2,7 +2,7 @@ All charts accept an optional third argument — a configuration object. If you 
 
 ```html
 <script type="module">
-  import { LineChart, GridLineType } from "@frnkclsst/d3charts";
+  import { LineChart, GridLineType, MarkerTypes } from "@frnkclsst/d3charts";
 
   var data = { ... };
 
